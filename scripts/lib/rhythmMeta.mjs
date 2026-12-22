@@ -18,36 +18,42 @@ export function countingFeelOf(rhythm) {
   }
 }
 
-/** 오프비트 판정 기준이 되는 "펄스" 간격(칸 수) */
-function pulseCells(rhythm) {
-  // 겹박자 16분 그리드(6/8, subdivision 6): 8분음표(2칸)가 펄스
-  if (rhythm.feelTiming === 'compound' && rhythm.subdivision === 6) return 2;
-  return rhythm.subdivision;
+/** 8분음표 하나가 차지하는 칸 수. 이보다 잘게 쪼갠 스트로크가 16분음표다. */
+function eighthCells(rhythm) {
+  const inThree = rhythm.feelTiming === 'triplet' || rhythm.feelTiming === 'compound';
+  return rhythm.subdivision / (inThree ? 3 : 2);
 }
 
 /**
  * 난이도 자동 점수 (0~1). 수동 태깅 전 임시값이자, 수동값이 없는 신규 패턴의 기본값.
- *   offbeat  펄스 위에 있지 않은 스트로크 비율 (싱코페이션)
- *   up       업스트로크 비율
- *   density  스트로크 수 / 루프 칸 수
- *   tie      붙임줄 유무
+ *   sixteenth  16분음표 자리에 있는 스트로크 비율 (손이 빨라지는 정도)
+ *   syncopated 박 첫머리를 비우거나 업으로 치는 박의 비율. 느린 리듬에서는 덜 어렵다
+ *   up         업스트로크 비율
+ *   density    박당 스트로크 수 (4개 = 1)
  */
 export function difficultyScore(rhythm, beatsPerBar) {
-  const strokes = rhythm.strokes ?? [];
+  const strokes = (rhythm.strokes ?? []).filter((stroke) => !stroke.tie);
   if (strokes.length === 0) return 0;
-  const bars = Math.max(1, Math.round(rhythm.bars ?? 1));
-  const cells = beatsPerBar * bars * rhythm.subdivision;
-  const pulse = pulseCells(rhythm);
-  const offbeat = strokes.filter((stroke) => stroke.step % pulse !== 0).length / strokes.length;
-  const up = strokes.filter((stroke) => stroke.dir === 'up').length / strokes.length;
-  const density = strokes.length / cells;
-  const tie = strokes.some((stroke) => stroke.tie) ? 1 : 0;
-  return 0.45 * offbeat + 0.3 * up + 0.15 * density + 0.1 * tie;
+  const beats = beatsPerBar * Math.max(1, Math.round(rhythm.bars ?? 1));
+  const eighth = eighthCells(rhythm);
+  const perBeat = strokes.length / beats;
+
+  const share = (test) => strokes.filter(test).length / strokes.length;
+  const sixteenth = share((stroke) => stroke.step % eighth !== 0);
+  const up = share((stroke) => stroke.dir === 'up');
+  let oddBeats = 0;
+  for (let beat = 0; beat < beats; beat += 1) {
+    const head = strokes.find((stroke) => stroke.step === beat * rhythm.subdivision);
+    if (!head || head.dir === 'up') oddBeats += 1;
+  }
+  const syncopated = (oddBeats / beats) * Math.min(1, perBeat / 2);
+
+  return 0.35 * sixteenth + 0.35 * syncopated + 0.2 * up + 0.1 * Math.min(1, perBeat / 4);
 }
 
 export function difficultyFromScore(score) {
-  if (score < 0.35) return 'beginner';
-  if (score < 0.55) return 'intermediate';
+  if (score < 0.13) return 'beginner';
+  if (score < 0.36) return 'intermediate';
   return 'advanced';
 }
 

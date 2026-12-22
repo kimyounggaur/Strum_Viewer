@@ -592,7 +592,7 @@
       },
       {
         "step": 14,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 15,
@@ -601,7 +601,7 @@
     ],
     "imageLeftPad": 0.222,
     "imageRightPad": 0.951,
-    "confidence": "verified-remote"
+    "confidence": "verified"
   },
   {
     "id": "calypso_ex01",
@@ -849,8 +849,17 @@
         "dir": "down"
       },
       {
+        "step": 3,
+        "dir": "up"
+      },
+      {
         "step": 4,
-        "dir": "down"
+        "dir": "up",
+        "tie": true
+      },
+      {
+        "step": 5,
+        "dir": "up"
       },
       {
         "step": 6,
@@ -869,8 +878,17 @@
         "dir": "down"
       },
       {
+        "step": 11,
+        "dir": "up"
+      },
+      {
         "step": 12,
-        "dir": "down"
+        "dir": "up",
+        "tie": true
+      },
+      {
+        "step": 13,
+        "dir": "up"
       },
       {
         "step": 14,
@@ -883,7 +901,7 @@
     ],
     "imageLeftPad": 0.228,
     "imageRightPad": 0.954,
-    "confidence": "verified-remote"
+    "confidence": "verified"
   },
   {
     "id": "slow-gogo_ex01",
@@ -901,7 +919,8 @@
       },
       {
         "step": 4,
-        "dir": "up"
+        "dir": "down",
+        "accent": true
       },
       {
         "step": 6,
@@ -917,7 +936,8 @@
       },
       {
         "step": 12,
-        "dir": "up"
+        "dir": "down",
+        "accent": true
       },
       {
         "step": 14,
@@ -926,7 +946,7 @@
     ],
     "imageLeftPad": 0.228,
     "imageRightPad": 0.954,
-    "confidence": "verified-remote"
+    "confidence": "verified"
   },
   {
     "id": "slow-gogo_ex02",
@@ -944,7 +964,8 @@
       },
       {
         "step": 4,
-        "dir": "up"
+        "dir": "down",
+        "accent": true
       },
       {
         "step": 6,
@@ -952,7 +973,7 @@
       },
       {
         "step": 7,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 8,
@@ -964,7 +985,8 @@
       },
       {
         "step": 12,
-        "dir": "up"
+        "dir": "down",
+        "accent": true
       },
       {
         "step": 14,
@@ -973,7 +995,7 @@
     ],
     "imageLeftPad": 0.228,
     "imageRightPad": 0.954,
-    "confidence": "verified-remote"
+    "confidence": "verified"
   },
   {
     "id": "six-eight_ex01",
@@ -1296,8 +1318,7 @@
     "strokes": [
       {
         "step": 0,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 1,
@@ -1330,8 +1351,7 @@
     ],
     "imageLeftPad": 0.22,
     "imageRightPad": 0.92,
-    "confidence": "verified",
-    "note": "verified: down-up swing on every beat"
+    "confidence": "verified"
   },
   {
     "id": "shuffle_ex02",
@@ -1401,8 +1421,7 @@
       },
       {
         "step": 3,
-        "dir": "up",
-        "tie": true
+        "dir": "up"
       },
       {
         "step": 5,
@@ -1419,8 +1438,7 @@
     ],
     "imageLeftPad": 0.22,
     "imageRightPad": 0.92,
-    "confidence": "verified",
-    "note": "verified: beat3 downbeat tied (slur), played as up on 2& held into 3"
+    "confidence": "verified"
   },
   {
     "id": "shuffle_ex04",
@@ -1514,9 +1532,8 @@
         "dir": "up"
       },
       {
-        "step": 4,
-        "dir": "down",
-        "tie": true
+        "step": 5,
+        "dir": "up"
       },
       {
         "step": 6,
@@ -1529,8 +1546,7 @@
     ],
     "imageLeftPad": 0.22,
     "imageRightPad": 0.92,
-    "confidence": "verified",
-    "note": "verified: beat1 quarter down; beat3 tied (no 3& up); beats 2,4 down-up"
+    "confidence": "verified"
   },
   {
     "id": "slow-rock_ex01",
@@ -1540,8 +1556,7 @@
     "strokes": [
       {
         "step": 0,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 1,
@@ -1553,8 +1568,7 @@
       },
       {
         "step": 3,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 4,
@@ -1566,8 +1580,7 @@
       },
       {
         "step": 6,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 7,
@@ -1579,8 +1592,7 @@
       },
       {
         "step": 9,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 10,
@@ -1656,7 +1668,7 @@
   },
   {
     "id": "slow-rock_ex03",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -1673,15 +1685,7 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -1689,15 +1693,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -1705,7 +1701,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 13,
+        "dir": "up"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -1715,7 +1735,7 @@
   },
   {
     "id": "slow-rock_ex04",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -1724,23 +1744,15 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 3,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -1748,15 +1760,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -1764,7 +1768,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
+        "dir": "up"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -1774,7 +1802,7 @@
   },
   {
     "id": "slow-rock_ex05",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -1783,16 +1811,8 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
         "dir": "down"
-      },
-      {
-        "step": 3,
-        "dir": "up"
       },
       {
         "step": 4,
@@ -1800,14 +1820,10 @@
       },
       {
         "step": 5,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 6,
-        "dir": "down"
-      },
-      {
-        "step": 7,
         "dir": "down"
       },
       {
@@ -1815,15 +1831,35 @@
         "dir": "down"
       },
       {
-        "step": 9,
-        "dir": "up"
-      },
-      {
         "step": 10,
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -1833,7 +1869,7 @@
   },
   {
     "id": "slow-rock_ex06",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -1850,15 +1886,7 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -1866,15 +1894,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -1882,7 +1902,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
+        "dir": "up"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -1892,7 +1936,7 @@
   },
   {
     "id": "slow-rock_ex07",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -1909,15 +1953,7 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -1925,15 +1961,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -1941,7 +1969,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -1951,7 +2003,7 @@
   },
   {
     "id": "slow-rock_ex08",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -1960,23 +2012,15 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 3,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -1984,15 +2028,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2000,7 +2036,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 13,
+        "dir": "up"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2010,7 +2070,7 @@
   },
   {
     "id": "slow-rock_ex09",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -2019,23 +2079,15 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 3,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -2043,15 +2095,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2059,7 +2103,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2069,7 +2137,7 @@
   },
   {
     "id": "slow-rock_ex10",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -2078,16 +2146,8 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
         "dir": "down"
-      },
-      {
-        "step": 3,
-        "dir": "up"
       },
       {
         "step": 4,
@@ -2095,22 +2155,14 @@
       },
       {
         "step": 5,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2118,7 +2170,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
+        "dir": "up"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2128,7 +2204,7 @@
   },
   {
     "id": "slow-rock_ex11",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -2137,15 +2213,7 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
-      },
-      {
-        "step": 3,
         "dir": "down"
       },
       {
@@ -2154,22 +2222,14 @@
       },
       {
         "step": 5,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2177,7 +2237,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 13,
+        "dir": "up"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2187,7 +2271,7 @@
   },
   {
     "id": "slow-rock_ex12",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
@@ -2204,39 +2288,59 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
         "dir": "down"
-      },
-      {
-        "step": 5,
-        "dir": "up"
       },
       {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 9,
-        "dir": "down"
-      },
-      {
-        "step": 10,
         "dir": "up"
       },
       {
-        "step": 11,
+        "step": 10,
+        "dir": "down"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 21,
+        "dir": "up"
+      },
+      {
+        "step": 22,
+        "dir": "down"
+      },
+      {
+        "step": 23,
         "dir": "up"
       }
     ],
@@ -2252,8 +2356,7 @@
     "strokes": [
       {
         "step": 0,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 1,
@@ -2277,8 +2380,7 @@
       },
       {
         "step": 6,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 7,
@@ -2307,7 +2409,7 @@
   },
   {
     "id": "twelve-eight_ex02",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2316,23 +2418,11 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "up"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -2341,22 +2431,42 @@
       },
       {
         "step": 7,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 8,
         "dir": "down"
       },
       {
-        "step": 9,
+        "step": 10,
         "dir": "down"
       },
       {
-        "step": 10,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 19,
         "dir": "up"
       },
       {
-        "step": 11,
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2366,7 +2476,7 @@
   },
   {
     "id": "twelve-eight_ex03",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2375,31 +2485,15 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "up"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
         "step": 6,
-        "dir": "down"
-      },
-      {
-        "step": 7,
         "dir": "down"
       },
       {
@@ -2408,14 +2502,38 @@
       },
       {
         "step": 9,
-        "dir": "down"
-      },
-      {
-        "step": 10,
         "dir": "up"
       },
       {
-        "step": 11,
+        "step": 10,
+        "dir": "down"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 21,
+        "dir": "up"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2425,7 +2543,7 @@
   },
   {
     "id": "twelve-eight_ex04",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2434,15 +2552,7 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "down"
-      },
-      {
-        "step": 3,
         "dir": "down"
       },
       {
@@ -2450,23 +2560,11 @@
         "dir": "down"
       },
       {
-        "step": 5,
-        "dir": "up"
-      },
-      {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2475,6 +2573,34 @@
       },
       {
         "step": 11,
+        "dir": "up"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
+        "dir": "down"
+      },
+      {
+        "step": 23,
         "dir": "up"
       }
     ],
@@ -2484,7 +2610,7 @@
   },
   {
     "id": "twelve-eight_ex05",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2501,15 +2627,7 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -2517,15 +2635,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2533,7 +2643,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 13,
+        "dir": "up"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2543,7 +2677,7 @@
   },
   {
     "id": "twelve-eight_ex06",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2552,23 +2686,15 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 3,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 4,
-        "dir": "down"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -2576,15 +2702,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2592,7 +2710,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
+        "dir": "up"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2602,7 +2744,7 @@
   },
   {
     "id": "twelve-eight_ex07",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2611,15 +2753,7 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
-      },
-      {
-        "step": 3,
         "dir": "down"
       },
       {
@@ -2628,22 +2762,14 @@
       },
       {
         "step": 5,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2651,7 +2777,31 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2661,7 +2811,7 @@
   },
   {
     "id": "twelve-eight_ex08",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2670,16 +2820,12 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "up"
-      },
-      {
         "step": 2,
         "dir": "down"
       },
       {
         "step": 3,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 4,
@@ -2687,22 +2833,14 @@
       },
       {
         "step": 5,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "up"
-      },
-      {
         "step": 8,
-        "dir": "down"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2710,7 +2848,35 @@
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
+        "dir": "up"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2720,7 +2886,7 @@
   },
   {
     "id": "twelve-eight_ex09",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2737,15 +2903,7 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "up"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -2761,15 +2919,39 @@
         "dir": "down"
       },
       {
-        "step": 9,
+        "step": 10,
         "dir": "down"
       },
       {
-        "step": 10,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 13,
         "dir": "up"
       },
       {
-        "step": 11,
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 19,
+        "dir": "up"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2779,7 +2961,7 @@
   },
   {
     "id": "twelve-eight_ex10",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2788,48 +2970,64 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 3,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 4,
         "dir": "down"
       },
       {
-        "step": 5,
-        "dir": "up"
-      },
-      {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 9,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 10,
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
         "dir": "up"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 21,
+        "dir": "up"
+      },
+      {
+        "step": 22,
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.22,
@@ -2838,7 +3036,7 @@
   },
   {
     "id": "twelve-eight_ex11",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2847,15 +3045,7 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
-      },
-      {
-        "step": 3,
         "dir": "down"
       },
       {
@@ -2871,15 +3061,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -2888,6 +3070,38 @@
       },
       {
         "step": 11,
+        "dir": "up"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
+        "dir": "down"
+      },
+      {
+        "step": 23,
         "dir": "up"
       }
     ],
@@ -2906,15 +3120,23 @@
         "dir": "down"
       },
       {
+        "step": 2,
+        "dir": "down"
+      },
+      {
         "step": 3,
         "dir": "down"
       },
       {
         "step": 5,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 6,
+        "dir": "down"
+      },
+      {
+        "step": 8,
         "dir": "down"
       },
       {
@@ -2923,7 +3145,7 @@
       },
       {
         "step": 11,
-        "dir": "up"
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.22,
@@ -2932,7 +3154,7 @@
   },
   {
     "id": "twelve-eight_ex13",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -2949,15 +3171,7 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down"
-      },
-      {
         "step": 4,
-        "dir": "up"
-      },
-      {
-        "step": 5,
         "dir": "down"
       },
       {
@@ -2973,15 +3187,39 @@
         "dir": "down"
       },
       {
-        "step": 9,
+        "step": 10,
         "dir": "down"
       },
       {
-        "step": 10,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 13,
         "dir": "up"
       },
       {
-        "step": 11,
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 19,
+        "dir": "up"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
         "dir": "down"
       }
     ],
@@ -2991,7 +3229,7 @@
   },
   {
     "id": "twelve-eight_ex14",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -3000,48 +3238,64 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 3,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 4,
         "dir": "down"
       },
       {
-        "step": 5,
-        "dir": "up"
-      },
-      {
         "step": 6,
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 9,
-        "dir": "down"
+        "dir": "up"
       },
       {
         "step": 10,
         "dir": "down"
       },
       {
-        "step": 11,
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
         "dir": "up"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 21,
+        "dir": "up"
+      },
+      {
+        "step": 22,
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.22,
@@ -3050,7 +3304,7 @@
   },
   {
     "id": "twelve-eight_ex15",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "compound",
     "bars": 1,
     "strokes": [
@@ -3059,15 +3313,7 @@
         "dir": "down"
       },
       {
-        "step": 1,
-        "dir": "down"
-      },
-      {
         "step": 2,
-        "dir": "up"
-      },
-      {
-        "step": 3,
         "dir": "down"
       },
       {
@@ -3083,15 +3329,7 @@
         "dir": "down"
       },
       {
-        "step": 7,
-        "dir": "down"
-      },
-      {
         "step": 8,
-        "dir": "up"
-      },
-      {
-        "step": 9,
         "dir": "down"
       },
       {
@@ -3100,6 +3338,38 @@
       },
       {
         "step": 11,
+        "dir": "up"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "up"
+      },
+      {
+        "step": 18,
+        "dir": "down"
+      },
+      {
+        "step": 20,
+        "dir": "down"
+      },
+      {
+        "step": 22,
+        "dir": "down"
+      },
+      {
+        "step": 23,
         "dir": "up"
       }
     ],
@@ -3118,15 +3388,23 @@
         "dir": "down"
       },
       {
+        "step": 2,
+        "dir": "down"
+      },
+      {
         "step": 3,
         "dir": "down"
       },
       {
         "step": 5,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 6,
+        "dir": "down"
+      },
+      {
+        "step": 8,
         "dir": "down"
       },
       {
@@ -3135,7 +3413,7 @@
       },
       {
         "step": 11,
-        "dir": "up"
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.22,
@@ -3201,7 +3479,7 @@
     ],
     "imageLeftPad": 0.22,
     "imageRightPad": 0.91,
-    "confidence": "low-approx"
+    "confidence": "verified"
   },
   {
     "id": "three-four_ex01",
@@ -3216,11 +3494,11 @@
       },
       {
         "step": 2,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 4,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 6,
@@ -3229,11 +3507,11 @@
       },
       {
         "step": 8,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 10,
-        "dir": "up"
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.2,
@@ -3417,7 +3695,7 @@
       },
       {
         "step": 1,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 2,
@@ -3426,7 +3704,7 @@
       },
       {
         "step": 3,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 4,
@@ -3435,7 +3713,7 @@
       },
       {
         "step": 5,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 6,
@@ -3444,7 +3722,7 @@
       },
       {
         "step": 7,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 8,
@@ -3453,7 +3731,7 @@
       },
       {
         "step": 9,
-        "dir": "up"
+        "dir": "down"
       },
       {
         "step": 10,
@@ -3462,7 +3740,7 @@
       },
       {
         "step": 11,
-        "dir": "up"
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.21,
@@ -3630,8 +3908,7 @@
     "strokes": [
       {
         "step": 0,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 1,
@@ -3643,8 +3920,7 @@
       },
       {
         "step": 3,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 4,
@@ -3656,8 +3932,7 @@
       },
       {
         "step": 6,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 7,
@@ -3670,19 +3945,17 @@
     ],
     "imageLeftPad": 0.17,
     "imageRightPad": 0.9,
-    "confidence": "verified",
-    "note": "1-bar triplet study, all downstrokes (corrected from subagent 2-bar/16th approximation)"
+    "confidence": "verified"
   },
   {
     "id": "three-four_ex11",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
       {
         "step": 0,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 1,
@@ -3693,22 +3966,12 @@
         "dir": "down"
       },
       {
-        "step": 3,
-        "dir": "down",
-        "accent": true
-      },
-      {
         "step": 4,
         "dir": "down"
       },
       {
-        "step": 5,
-        "dir": "down"
-      },
-      {
         "step": 6,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 7,
@@ -3717,26 +3980,40 @@
       {
         "step": 8,
         "dir": "down"
+      },
+      {
+        "step": 10,
+        "dir": "down"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 13,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.17,
     "imageRightPad": 0.9,
-    "confidence": "verified",
-    "note": "1-bar triplet study (sixteenth ornament on triplet not representable on subdiv-3 grid)"
+    "confidence": "verified"
   },
   {
     "id": "three-four_ex12",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
       {
         "step": 0,
-        "dir": "down",
-        "accent": true
-      },
-      {
-        "step": 1,
         "dir": "down"
       },
       {
@@ -3745,59 +4022,62 @@
       },
       {
         "step": 3,
-        "dir": "down",
-        "accent": true
+        "dir": "down"
       },
       {
         "step": 4,
         "dir": "down"
       },
       {
-        "step": 5,
-        "dir": "down"
-      },
-      {
         "step": 6,
-        "dir": "down",
-        "accent": true
-      },
-      {
-        "step": 7,
         "dir": "down"
       },
       {
         "step": 8,
         "dir": "down"
+      },
+      {
+        "step": 9,
+        "dir": "down"
+      },
+      {
+        "step": 10,
+        "dir": "down"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 15,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.17,
     "imageRightPad": 0.9,
-    "confidence": "verified",
-    "note": "1-bar triplet study (middle-note sixteenth ornament not representable on subdiv-3 grid)"
+    "confidence": "verified"
   },
   {
     "id": "three-four_ex13",
-    "subdivision": 3,
+    "subdivision": 6,
     "feelTiming": "triplet",
     "bars": 1,
     "strokes": [
       {
         "step": 0,
-        "dir": "down",
-        "accent": true
-      },
-      {
-        "step": 1,
         "dir": "down"
       },
       {
         "step": 2,
         "dir": "down"
-      },
-      {
-        "step": 3,
-        "dir": "down",
-        "accent": true
       },
       {
         "step": 4,
@@ -3809,21 +4089,39 @@
       },
       {
         "step": 6,
-        "dir": "down",
-        "accent": true
-      },
-      {
-        "step": 7,
         "dir": "down"
       },
       {
         "step": 8,
         "dir": "down"
+      },
+      {
+        "step": 10,
+        "dir": "down"
+      },
+      {
+        "step": 11,
+        "dir": "down"
+      },
+      {
+        "step": 12,
+        "dir": "down"
+      },
+      {
+        "step": 14,
+        "dir": "down"
+      },
+      {
+        "step": 16,
+        "dir": "down"
+      },
+      {
+        "step": 17,
+        "dir": "down"
       }
     ],
     "imageLeftPad": 0.17,
     "imageRightPad": 0.9,
-    "confidence": "verified",
-    "note": "1-bar triplet study (last-note sixteenth ornament not representable on subdiv-3 grid)"
+    "confidence": "verified"
   }
 ]

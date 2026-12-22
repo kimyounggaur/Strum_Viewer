@@ -6,10 +6,10 @@ import { buildTimeline } from './timeline';
 /**
  * 골든 회귀 테스트.
  *
- * 76개 패턴(735 스트로크)을 추천 BPM에서 어떤 시각에 예약하는지를
- * `__golden__/timeline.golden.json`에 고정한다. 이 파일은 Phase 0에서 옛 엔진
- * (`schedulePattern`)으로 만들었고, Phase 1의 `buildTimeline()`이 같은 파일을 그대로
- * 통과함으로써 두 구현의 타이밍이 동일함을 보장한다.
+ * 76개 패턴(815 스트로크)을 추천 BPM에서 어떤 시각에 예약하는지를
+ * `__golden__/timeline.golden.json`에 고정한다. 엔진 타이밍은 옛 구현(`schedulePattern`)과
+ * 같은 값임을 확인했고, 스트로크 자체는 악보 이미지와 대조한 데이터다
+ * (scripts/lib/scoreLayout.test.ts).
  *
  * 골든을 의도적으로 바꿀 때만 `npx vitest run -u`로 갱신한다.
  */
@@ -42,10 +42,10 @@ export function buildGolden(): GoldenEntry[] {
 }
 
 describe('타임라인 골든', () => {
-  it('76개 패턴·735개 스트로크의 예약 시각이 골든과 일치한다', async () => {
+  it('76개 패턴·815개 스트로크의 예약 시각이 골든과 일치한다', async () => {
     const golden = buildGolden();
     expect(golden).toHaveLength(76);
-    expect(golden.reduce((sum, entry) => sum + entry.strokes.length, 0)).toBe(735);
+    expect(golden.reduce((sum, entry) => sum + entry.strokes.length, 0)).toBe(815);
     await expect(JSON.stringify(golden, null, 2) + '\n').toMatchFileSnapshot(
       './__golden__/timeline.golden.json',
     );

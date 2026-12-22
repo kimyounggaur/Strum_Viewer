@@ -65,17 +65,6 @@ export function progressToStep(progress: number, rhythm: StrumRhythm): number {
   );
 }
 
-export function strokeXNorm(stroke: Stroke, rhythm: StrumRhythm): number {
-  if (typeof stroke.xNorm === 'number') {
-    return clamp(stroke.xNorm, 0, 1);
-  }
-
-  const left = rhythm.imageLeftPad ?? 0.12;
-  const right = rhythm.imageRightPad ?? 0.92;
-  const cells = Math.max(1, cellsInLoop(rhythm) - 1);
-  return left + (right - left) * (stroke.step / cells);
-}
-
 export function formatBeatLabels(rhythm: StrumRhythm): string[] {
   const labels: string[] = [];
   const tripletLabels = ['1', '&', 'a'];

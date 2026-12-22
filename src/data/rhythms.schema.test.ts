@@ -78,16 +78,15 @@ describe('리듬 데이터 스키마', () => {
 });
 
 describe('Phase 3 메타데이터', () => {
-  it('모든 리듬에 confidence가 있고, 근사치는 slow-gogo_ex03 하나뿐', () => {
-    const approx = entries.filter(([, rhythm]) => rhythm.confidence === 'approx').map(([id]) => id);
-    expect(entries.every(([, rhythm]) => rhythm.confidence !== undefined)).toBe(true);
-    expect(approx).toEqual(['slow-gogo_ex03']);
+  it('모든 리듬이 악보와 대조를 마쳤다(근사치 없음)', () => {
+    expect(entries.every(([, rhythm]) => rhythm.confidence === 'verified')).toBe(true);
   });
 
   it('매니페스트: 한글 제목·썸네일·세는 느낌·난이도 출처', () => {
     for (const pattern of strumPatterns) {
       expect(pattern.titleKo).toMatch(/ Ex\d{2}$/);
-      expect(pattern.thumbSrc).toMatch(/^\/strums\/.+\.(webp|png)$/);
+      expect(pattern.thumb.src).toMatch(/^\/strums\/.+\.(webp|png)$/);
+      expect(pattern.thumb.width / pattern.thumb.height).toBeGreaterThan(2);
       expect(['straight-8', 'straight-16', 'swing', 'triplet', 'compound']).toContain(
         pattern.countingFeel,
       );

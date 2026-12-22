@@ -12,9 +12,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX01.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex01.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex01.webp",
     "width": 2372,
     "height": 577,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex01.webp",
+      "width": 960,
+      "height": 234
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex01.webp",
+      "width": 1600,
+      "height": 507,
+      "strokeX": [
+        0.054,
+        0.291,
+        0.47,
+        0.589,
+        0.648,
+        0.767,
+        0.884,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -45,12 +70,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX02.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex02.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex02.webp",
     "width": 2372,
     "height": 576,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex02.webp",
+      "width": 960,
+      "height": 233
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex02.webp",
+      "width": 1600,
+      "height": 506,
+      "strokeX": [
+        0.054,
+        0.291,
+        0.47,
+        0.589,
+        0.648,
+        0.707,
+        0.767,
+        0.884,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "intermediate",
+    "difficulty": "advanced",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -78,9 +129,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX03.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex03.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex03.webp",
     "width": 2372,
     "height": 590,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex03.webp",
+      "width": 960,
+      "height": 239
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex03.webp",
+      "width": 1600,
+      "height": 516,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.291,
+        0.41,
+        0.47,
+        0.589,
+        0.648,
+        0.767,
+        0.884,
+        0.945
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -111,9 +189,37 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex04",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX04.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex04.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex04.webp",
     "width": 2372,
     "height": 579,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex04.webp",
+      "width": 960,
+      "height": 234
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex04.webp",
+      "width": 1600,
+      "height": 508,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.291,
+        0.41,
+        0.47,
+        0.589,
+        0.648,
+        0.707,
+        0.767,
+        0.884,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -144,9 +250,37 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex05",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX05.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex05.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex05.webp",
     "width": 2370,
     "height": 580,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex05.webp",
+      "width": 960,
+      "height": 235
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex05.webp",
+      "width": 1600,
+      "height": 509,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.292,
+        0.411,
+        0.47,
+        0.589,
+        0.648,
+        0.766,
+        0.826,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -177,12 +311,39 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex06",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX06.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex06.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex06.webp",
     "width": 2370,
     "height": 576,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex06.webp",
+      "width": 960,
+      "height": 233
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex06.webp",
+      "width": 1600,
+      "height": 506,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.292,
+        0.411,
+        0.47,
+        0.588,
+        0.648,
+        0.766,
+        0.826,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.95
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "intermediate",
+    "difficulty": "advanced",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -210,12 +371,39 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex07",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX07.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex07.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex07.webp",
     "width": 2370,
     "height": 578,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex07.webp",
+      "width": 960,
+      "height": 234
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex07.webp",
+      "width": 1600,
+      "height": 470,
+      "strokeX": [
+        0.054,
+        0.233,
+        0.292,
+        0.351,
+        0.411,
+        0.588,
+        0.648,
+        0.766,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.95
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "intermediate",
+    "difficulty": "advanced",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -243,9 +431,37 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex08",
     "originalFileName": "16Beat Variation Strum Pattern Ex 1~4(POD&전자책용)EX08.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex08.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex08.webp",
     "width": 2370,
     "height": 579,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex08.webp",
+      "width": 960,
+      "height": 235
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex08.webp",
+      "width": 1600,
+      "height": 471,
+      "strokeX": [
+        0.054,
+        0.233,
+        0.292,
+        0.351,
+        0.411,
+        0.588,
+        0.648,
+        0.707,
+        0.766,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.95
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "advanced",
@@ -276,9 +492,37 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex09",
     "originalFileName": "16Beat Variation Strum Pattern Ex 9~12(POD&전자책용)EX09.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex09.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex09.webp",
     "width": 2373,
     "height": 580,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex09.webp",
+      "width": 960,
+      "height": 235
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex09.webp",
+      "width": 1600,
+      "height": 471,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.233,
+        0.292,
+        0.351,
+        0.411,
+        0.589,
+        0.648,
+        0.766,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "advanced",
@@ -309,9 +553,37 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex10",
     "originalFileName": "16Beat Variation Strum Pattern Ex 9~12(POD&전자책용)EX10.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex10.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex10.webp",
     "width": 2373,
     "height": 578,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex10.webp",
+      "width": 960,
+      "height": 234
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex10.webp",
+      "width": 1600,
+      "height": 470,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.233,
+        0.292,
+        0.351,
+        0.411,
+        0.588,
+        0.648,
+        0.766,
+        0.826,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "advanced",
@@ -342,9 +614,35 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex11",
     "originalFileName": "16Beat Variation Strum Pattern Ex 9~12(POD&전자책용)EX11.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex11.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex11.webp",
     "width": 2373,
     "height": 578,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex11.webp",
+      "width": 960,
+      "height": 234
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex11.webp",
+      "width": 1600,
+      "height": 507,
+      "strokeX": [
+        0.054,
+        0.233,
+        0.351,
+        0.411,
+        0.589,
+        0.707,
+        0.766,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "advanced",
@@ -375,9 +673,33 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex12",
     "originalFileName": "16Beat Variation Strum Pattern Ex 9~12(POD&전자책용)EX12.png",
     "imageSrc": "/strums/sixteen-beat-variation/ex12.png",
-    "thumbSrc": "/strums/sixteen-beat-variation/thumbs/ex12.webp",
     "width": 2373,
     "height": 580,
+    "thumb": {
+      "src": "/strums/sixteen-beat-variation/thumbs/ex12.webp",
+      "width": 960,
+      "height": 235
+    },
+    "score": {
+      "src": "/strums/sixteen-beat-variation/score/ex12.webp",
+      "width": 1600,
+      "height": 471,
+      "strokeX": [
+        0.054,
+        0.233,
+        0.411,
+        0.589,
+        0.766,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "advanced",
@@ -408,9 +730,32 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex01.png",
     "imageSrc": "/strums/three-four/ex01.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex01.webp",
     "width": 1158,
     "height": 432,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex01.webp",
+      "width": 960,
+      "height": 307
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex01.webp",
+      "width": 868,
+      "height": 351,
+      "strokeX": [
+        0.055,
+        0.193,
+        0.331,
+        0.591,
+        0.728,
+        0.866
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.197,
+        0.945
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
     "difficulty": "beginner",
@@ -428,8 +773,7 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
       "3/4",
       "ex01",
       "ex1"
-    ],
-    "notes": "악보 위 줄은 기본형(모두 다운), 아래 줄은 변형(다운-업-업)입니다. 재생은 아래 줄 기준입니다."
+    ]
   },
   {
     "id": "three-four_ex02",
@@ -440,12 +784,35 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex02.png",
     "imageSrc": "/strums/three-four/ex02.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex02.webp",
     "width": 1156,
     "height": 297,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex02.webp",
+      "width": 960,
+      "height": 247
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex02.webp",
+      "width": 868,
+      "height": 297,
+      "strokeX": [
+        0.055,
+        0.193,
+        0.331,
+        0.591,
+        0.729,
+        0.866
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.196,
+        0.946
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -471,9 +838,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex03.png",
     "imageSrc": "/strums/three-four/ex03.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex03.webp",
     "width": 1154,
     "height": 334,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex03.webp",
+      "width": 960,
+      "height": 278
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex03.webp",
+      "width": 868,
+      "height": 305,
+      "strokeX": [
+        0.055,
+        0.124,
+        0.193,
+        0.331,
+        0.591,
+        0.659,
+        0.728,
+        0.866
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.196,
+        0.947
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
     "difficulty": "beginner",
@@ -502,9 +894,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex04",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex04.png",
     "imageSrc": "/strums/three-four/ex04.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex04.webp",
     "width": 1158,
     "height": 298,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex04.webp",
+      "width": 960,
+      "height": 247
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex04.webp",
+      "width": 868,
+      "height": 298,
+      "strokeX": [
+        0.055,
+        0.193,
+        0.262,
+        0.331,
+        0.591,
+        0.728,
+        0.797,
+        0.866
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.194,
+        0.943
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
     "difficulty": "beginner",
@@ -533,9 +950,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex05",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex05.png",
     "imageSrc": "/strums/three-four/ex05.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex05.webp",
     "width": 1154,
     "height": 297,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex05.webp",
+      "width": 960,
+      "height": 247
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex05.webp",
+      "width": 868,
+      "height": 297,
+      "strokeX": [
+        0.055,
+        0.193,
+        0.331,
+        0.4,
+        0.591,
+        0.728,
+        0.866,
+        0.935
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.195,
+        0.946
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
     "difficulty": "beginner",
@@ -564,12 +1006,41 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex06",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex06.png",
     "imageSrc": "/strums/three-four/ex06.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex06.webp",
     "width": 1155,
     "height": 339,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex06.webp",
+      "width": 960,
+      "height": 282
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex06.webp",
+      "width": 868,
+      "height": 339,
+      "strokeX": [
+        0.055,
+        0.124,
+        0.193,
+        0.262,
+        0.331,
+        0.4,
+        0.591,
+        0.659,
+        0.728,
+        0.797,
+        0.866,
+        0.935
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.196,
+        0.947
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -595,12 +1066,39 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex07",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex07.png",
     "imageSrc": "/strums/three-four/ex07.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex07.webp",
     "width": 1155,
     "height": 298,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex07.webp",
+      "width": 960,
+      "height": 248
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex07.webp",
+      "width": 868,
+      "height": 298,
+      "strokeX": [
+        0.055,
+        0.124,
+        0.193,
+        0.262,
+        0.331,
+        0.591,
+        0.659,
+        0.728,
+        0.797,
+        0.866
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.196,
+        0.947
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -626,12 +1124,39 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex08",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex08.png",
     "imageSrc": "/strums/three-four/ex08.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex08.webp",
     "width": 1153,
     "height": 297,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex08.webp",
+      "width": 960,
+      "height": 247
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex08.webp",
+      "width": 868,
+      "height": 297,
+      "strokeX": [
+        0.055,
+        0.193,
+        0.262,
+        0.331,
+        0.4,
+        0.591,
+        0.728,
+        0.797,
+        0.866,
+        0.935
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.195,
+        0.947
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -657,12 +1182,39 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex09",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex09.png",
     "imageSrc": "/strums/three-four/ex09.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex09.webp",
     "width": 1154,
     "height": 298,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex09.webp",
+      "width": 960,
+      "height": 248
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex09.webp",
+      "width": 868,
+      "height": 298,
+      "strokeX": [
+        0.055,
+        0.124,
+        0.193,
+        0.331,
+        0.4,
+        0.591,
+        0.659,
+        0.728,
+        0.866,
+        0.935
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.196,
+        0.947
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -688,12 +1240,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex10",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex10.png",
     "imageSrc": "/strums/three-four/ex10.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex10.webp",
     "width": 1143,
     "height": 323,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex10.webp",
+      "width": 960,
+      "height": 241
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex10.webp",
+      "width": 923,
+      "height": 247,
+      "strokeX": [
+        0.051,
+        0.157,
+        0.263,
+        0.369,
+        0.475,
+        0.58,
+        0.686,
+        0.792,
+        0.898
+      ],
+      "startX": 0.051,
+      "endX": 1.004,
+      "region": [
+        0.149,
+        0.956
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "triplet",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -719,9 +1297,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex11",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex11.png",
     "imageSrc": "/strums/three-four/ex11.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex11.webp",
     "width": 1143,
     "height": 274,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex11.webp",
+      "width": 960,
+      "height": 230
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex11.webp",
+      "width": 923,
+      "height": 249,
+      "strokeX": [
+        0.051,
+        0.104,
+        0.157,
+        0.263,
+        0.369,
+        0.422,
+        0.475,
+        0.58,
+        0.686,
+        0.739,
+        0.792,
+        0.898
+      ],
+      "startX": 0.051,
+      "endX": 1.004,
+      "region": [
+        0.149,
+        0.956
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -739,8 +1346,7 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
       "3/4",
       "ex11",
       "ex11"
-    ],
-    "notes": "셋잇단 위의 16분음표 장식음은 재생에 반영되지 않습니다. 악보를 보고 직접 넣어 연습하세요."
+    ]
   },
   {
     "id": "three-four_ex12",
@@ -751,9 +1357,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex12",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex12.png",
     "imageSrc": "/strums/three-four/ex12.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex12.webp",
     "width": 1144,
     "height": 267,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex12.webp",
+      "width": 960,
+      "height": 224
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex12.webp",
+      "width": 923,
+      "height": 246,
+      "strokeX": [
+        0.051,
+        0.157,
+        0.21,
+        0.263,
+        0.369,
+        0.475,
+        0.528,
+        0.58,
+        0.686,
+        0.792,
+        0.845,
+        0.898
+      ],
+      "startX": 0.051,
+      "endX": 1.004,
+      "region": [
+        0.15,
+        0.956
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -771,8 +1406,7 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
       "3/4",
       "ex12",
       "ex12"
-    ],
-    "notes": "셋잇단 가운데 음의 16분음표 장식음은 재생에 반영되지 않습니다. 악보를 보고 직접 넣어 연습하세요."
+    ]
   },
   {
     "id": "three-four_ex13",
@@ -783,9 +1417,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex13",
     "originalFileName": "4분의 3박 스트럼 1(Remake)[POD&전자책]Ex13.png",
     "imageSrc": "/strums/three-four/ex13.png",
-    "thumbSrc": "/strums/three-four/thumbs/ex13.webp",
     "width": 1144,
     "height": 268,
+    "thumb": {
+      "src": "/strums/three-four/thumbs/ex13.webp",
+      "width": 960,
+      "height": 225
+    },
+    "score": {
+      "src": "/strums/three-four/score/ex13.webp",
+      "width": 923,
+      "height": 243,
+      "strokeX": [
+        0.051,
+        0.157,
+        0.263,
+        0.316,
+        0.369,
+        0.475,
+        0.58,
+        0.633,
+        0.686,
+        0.792,
+        0.898,
+        0.951
+      ],
+      "startX": 0.051,
+      "endX": 1.004,
+      "region": [
+        0.15,
+        0.956
+      ]
+    },
     "timeSignature": "3/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -803,8 +1466,7 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
       "3/4",
       "ex13",
       "ex13"
-    ],
-    "notes": "셋잇단 마지막 음의 16분음표 장식음은 재생에 반영되지 않습니다. 악보를 보고 직접 넣어 연습하세요."
+    ]
   },
   {
     "id": "twelve-eight_ex01",
@@ -815,12 +1477,41 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex01.png",
     "imageSrc": "/strums/twelve-eight/ex01.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex01.webp",
     "width": 554,
     "height": 115,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex01.webp",
+      "width": 960,
+      "height": 199
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex01.webp",
+      "width": 1600,
+      "height": 400,
+      "strokeX": [
+        0.055,
+        0.133,
+        0.211,
+        0.292,
+        0.37,
+        0.448,
+        0.545,
+        0.607,
+        0.685,
+        0.766,
+        0.844,
+        0.922
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.952
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 45,
@@ -847,9 +1538,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex02.png",
     "imageSrc": "/strums/twelve-eight/ex02.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex02.webp",
     "width": 553,
     "height": 125,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex02.webp",
+      "width": 960,
+      "height": 217
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex02.webp",
+      "width": 1600,
+      "height": 435,
+      "strokeX": [
+        0.054,
+        0.133,
+        0.211,
+        0.292,
+        0.33,
+        0.37,
+        0.448,
+        0.545,
+        0.607,
+        0.685,
+        0.766,
+        0.805,
+        0.844,
+        0.923
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.953
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -879,9 +1601,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex03.png",
     "imageSrc": "/strums/twelve-eight/ex03.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex03.webp",
     "width": 553,
     "height": 126,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex03.webp",
+      "width": 960,
+      "height": 219
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex03.webp",
+      "width": 1600,
+      "height": 439,
+      "strokeX": [
+        0.054,
+        0.133,
+        0.211,
+        0.292,
+        0.37,
+        0.409,
+        0.448,
+        0.546,
+        0.607,
+        0.686,
+        0.766,
+        0.845,
+        0.883,
+        0.923
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.953
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -911,9 +1664,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex04",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex04.png",
     "imageSrc": "/strums/twelve-eight/ex04.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex04.webp",
     "width": 554,
     "height": 125,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex04.webp",
+      "width": 960,
+      "height": 217
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex04.webp",
+      "width": 1600,
+      "height": 438,
+      "strokeX": [
+        0.054,
+        0.132,
+        0.21,
+        0.291,
+        0.369,
+        0.447,
+        0.486,
+        0.544,
+        0.605,
+        0.684,
+        0.764,
+        0.842,
+        0.92,
+        0.975
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.192,
+        0.956
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -943,9 +1727,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex05",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex05.png",
     "imageSrc": "/strums/twelve-eight/ex05.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex05.webp",
     "width": 554,
     "height": 126,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex05.webp",
+      "width": 960,
+      "height": 218
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex05.webp",
+      "width": 1600,
+      "height": 438,
+      "strokeX": [
+        0.054,
+        0.093,
+        0.132,
+        0.211,
+        0.308,
+        0.369,
+        0.447,
+        0.528,
+        0.566,
+        0.606,
+        0.684,
+        0.781,
+        0.842,
+        0.921
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.953
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -975,9 +1790,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex06",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex06.png",
     "imageSrc": "/strums/twelve-eight/ex06.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex06.webp",
     "width": 553,
     "height": 125,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex06.webp",
+      "width": 960,
+      "height": 217
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex06.webp",
+      "width": 1600,
+      "height": 431,
+      "strokeX": [
+        0.054,
+        0.132,
+        0.171,
+        0.211,
+        0.308,
+        0.369,
+        0.447,
+        0.528,
+        0.606,
+        0.645,
+        0.684,
+        0.781,
+        0.843,
+        0.921
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.955
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1007,9 +1853,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex07",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex07.png",
     "imageSrc": "/strums/twelve-eight/ex07.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex07.webp",
     "width": 556,
     "height": 126,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex07.webp",
+      "width": 960,
+      "height": 218
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex07.webp",
+      "width": 1600,
+      "height": 435,
+      "strokeX": [
+        0.055,
+        0.133,
+        0.211,
+        0.25,
+        0.308,
+        0.369,
+        0.448,
+        0.528,
+        0.606,
+        0.684,
+        0.723,
+        0.781,
+        0.843,
+        0.921
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.195,
+        0.955
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1039,9 +1916,42 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex08",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex08.png",
     "imageSrc": "/strums/twelve-eight/ex08.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex08.webp",
     "width": 553,
     "height": 127,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex08.webp",
+      "width": 960,
+      "height": 220
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex08.webp",
+      "width": 1600,
+      "height": 442,
+      "strokeX": [
+        0.054,
+        0.133,
+        0.171,
+        0.211,
+        0.249,
+        0.308,
+        0.369,
+        0.448,
+        0.528,
+        0.606,
+        0.645,
+        0.685,
+        0.723,
+        0.782,
+        0.843,
+        0.922
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.954
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1071,9 +1981,42 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex09",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex09.png",
     "imageSrc": "/strums/twelve-eight/ex09.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex09.webp",
     "width": 555,
     "height": 126,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex09.webp",
+      "width": 960,
+      "height": 218
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex09.webp",
+      "width": 1600,
+      "height": 440,
+      "strokeX": [
+        0.055,
+        0.094,
+        0.133,
+        0.212,
+        0.292,
+        0.331,
+        0.371,
+        0.449,
+        0.53,
+        0.569,
+        0.608,
+        0.687,
+        0.768,
+        0.806,
+        0.846,
+        0.925
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.192,
+        0.95
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1103,9 +2046,42 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex10",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex10.png",
     "imageSrc": "/strums/twelve-eight/ex10.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex10.webp",
     "width": 556,
     "height": 129,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex10.webp",
+      "width": 960,
+      "height": 223
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex10.webp",
+      "width": 1600,
+      "height": 440,
+      "strokeX": [
+        0.055,
+        0.133,
+        0.172,
+        0.212,
+        0.293,
+        0.371,
+        0.41,
+        0.449,
+        0.53,
+        0.609,
+        0.648,
+        0.687,
+        0.768,
+        0.846,
+        0.885,
+        0.925
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.192,
+        0.948
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1135,9 +2111,42 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex11",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex11.png",
     "imageSrc": "/strums/twelve-eight/ex11.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex11.webp",
     "width": 562,
     "height": 125,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex11.webp",
+      "width": 960,
+      "height": 214
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex11.webp",
+      "width": 1600,
+      "height": 427,
+      "strokeX": [
+        0.055,
+        0.133,
+        0.212,
+        0.25,
+        0.292,
+        0.37,
+        0.449,
+        0.487,
+        0.529,
+        0.607,
+        0.685,
+        0.724,
+        0.766,
+        0.844,
+        0.922,
+        0.978
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.2,
+        0.951
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1167,9 +2176,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex12",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex12.png",
     "imageSrc": "/strums/twelve-eight/ex12.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex12.webp",
     "width": 554,
     "height": 120,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex12.webp",
+      "width": 960,
+      "height": 208
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex12.webp",
+      "width": 1600,
+      "height": 406,
+      "strokeX": [
+        0.055,
+        0.212,
+        0.292,
+        0.449,
+        0.53,
+        0.687,
+        0.768,
+        0.925
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.95
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "beginner",
@@ -1199,9 +2233,42 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex13",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex13.png",
     "imageSrc": "/strums/twelve-eight/ex13.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex13.webp",
     "width": 554,
     "height": 128,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex13.webp",
+      "width": 960,
+      "height": 222
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex13.webp",
+      "width": 1600,
+      "height": 436,
+      "strokeX": [
+        0.055,
+        0.093,
+        0.133,
+        0.212,
+        0.292,
+        0.331,
+        0.371,
+        0.449,
+        0.53,
+        0.569,
+        0.608,
+        0.687,
+        0.768,
+        0.806,
+        0.846,
+        0.925
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.95
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1231,9 +2298,42 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex14",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex14.png",
     "imageSrc": "/strums/twelve-eight/ex14.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex14.webp",
     "width": 553,
     "height": 130,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex14.webp",
+      "width": 960,
+      "height": 226
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex14.webp",
+      "width": 1600,
+      "height": 444,
+      "strokeX": [
+        0.055,
+        0.133,
+        0.172,
+        0.211,
+        0.292,
+        0.371,
+        0.41,
+        0.449,
+        0.53,
+        0.609,
+        0.647,
+        0.687,
+        0.768,
+        0.846,
+        0.885,
+        0.925
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.952
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1263,9 +2363,42 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex15",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex15.png",
     "imageSrc": "/strums/twelve-eight/ex15.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex15.webp",
     "width": 554,
     "height": 130,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex15.webp",
+      "width": 960,
+      "height": 225
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex15.webp",
+      "width": 1600,
+      "height": 443,
+      "strokeX": [
+        0.055,
+        0.133,
+        0.211,
+        0.25,
+        0.292,
+        0.37,
+        0.448,
+        0.487,
+        0.529,
+        0.607,
+        0.685,
+        0.724,
+        0.766,
+        0.844,
+        0.922,
+        0.978
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.192,
+        0.954
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "intermediate",
@@ -1295,9 +2428,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex16",
     "originalFileName": "8분의 12박 스트럼 1(Remake)[POD&전자책]Ex16.png",
     "imageSrc": "/strums/twelve-eight/ex16.png",
-    "thumbSrc": "/strums/twelve-eight/thumbs/ex16.webp",
     "width": 555,
     "height": 121,
+    "thumb": {
+      "src": "/strums/twelve-eight/thumbs/ex16.webp",
+      "width": 960,
+      "height": 209
+    },
+    "score": {
+      "src": "/strums/twelve-eight/score/ex16.webp",
+      "width": 1600,
+      "height": 406,
+      "strokeX": [
+        0.055,
+        0.212,
+        0.292,
+        0.449,
+        0.53,
+        0.687,
+        0.768,
+        0.925
+      ],
+      "startX": 0.055,
+      "endX": 1.004,
+      "region": [
+        0.194,
+        0.952
+      ]
+    },
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "difficulty": "beginner",
@@ -1327,9 +2485,32 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex01.png",
     "imageSrc": "/strums/six-eight/ex01.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex01.webp",
     "width": 554,
     "height": 116,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex01.webp",
+      "width": 960,
+      "height": 201
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex01.webp",
+      "width": 1600,
+      "height": 388,
+      "strokeX": [
+        0.053,
+        0.211,
+        0.37,
+        0.528,
+        0.687,
+        0.845
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.165,
+        0.951
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
     "difficulty": "beginner",
@@ -1358,12 +2539,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex02.png",
     "imageSrc": "/strums/six-eight/ex02.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex02.webp",
     "width": 553,
     "height": 126,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex02.webp",
+      "width": 960,
+      "height": 219
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex02.webp",
+      "width": 1600,
+      "height": 425,
+      "strokeX": [
+        0.053,
+        0.132,
+        0.211,
+        0.37,
+        0.528,
+        0.687,
+        0.845
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.164,
+        0.951
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 50,
@@ -1389,12 +2594,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex03.png",
     "imageSrc": "/strums/six-eight/ex03.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex03.webp",
     "width": 553,
     "height": 125,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex03.webp",
+      "width": 960,
+      "height": 217
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex03.webp",
+      "width": 1600,
+      "height": 418,
+      "strokeX": [
+        0.053,
+        0.211,
+        0.29,
+        0.37,
+        0.528,
+        0.687,
+        0.845
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.166,
+        0.953
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 50,
@@ -1420,12 +2649,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex04",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex04.png",
     "imageSrc": "/strums/six-eight/ex04.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex04.webp",
     "width": 554,
     "height": 123,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex04.webp",
+      "width": 960,
+      "height": 213
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex04.webp",
+      "width": 1600,
+      "height": 414,
+      "strokeX": [
+        0.053,
+        0.211,
+        0.37,
+        0.449,
+        0.528,
+        0.687,
+        0.845
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.164,
+        0.949
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 50,
@@ -1451,12 +2704,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex05",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex05.png",
     "imageSrc": "/strums/six-eight/ex05.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex05.webp",
     "width": 554,
     "height": 127,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex05.webp",
+      "width": 960,
+      "height": 220
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex05.webp",
+      "width": 1600,
+      "height": 429,
+      "strokeX": [
+        0.053,
+        0.211,
+        0.37,
+        0.528,
+        0.607,
+        0.687,
+        0.845
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.164,
+        0.949
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 50,
@@ -1482,12 +2759,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex06",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex06.png",
     "imageSrc": "/strums/six-eight/ex06.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex06.webp",
     "width": 554,
     "height": 126,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex06.webp",
+      "width": 960,
+      "height": 218
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex06.webp",
+      "width": 1600,
+      "height": 425,
+      "strokeX": [
+        0.053,
+        0.211,
+        0.37,
+        0.528,
+        0.687,
+        0.766,
+        0.845
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.164,
+        0.949
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 50,
@@ -1513,12 +2814,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex07",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex07.png",
     "imageSrc": "/strums/six-eight/ex07.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex07.webp",
     "width": 555,
     "height": 123,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex07.webp",
+      "width": 960,
+      "height": 213
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex07.webp",
+      "width": 1600,
+      "height": 411,
+      "strokeX": [
+        0.053,
+        0.211,
+        0.37,
+        0.528,
+        0.687,
+        0.845,
+        0.925
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.165,
+        0.949
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 50,
@@ -1544,12 +2869,37 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex08",
     "originalFileName": "8분의 6박 스트럼 1(Remake)[POD&전자책]Ex08.png",
     "imageSrc": "/strums/six-eight/ex08.png",
-    "thumbSrc": "/strums/six-eight/thumbs/ex08.webp",
     "width": 554,
     "height": 128,
+    "thumb": {
+      "src": "/strums/six-eight/thumbs/ex08.webp",
+      "width": 960,
+      "height": 222
+    },
+    "score": {
+      "src": "/strums/six-eight/score/ex08.webp",
+      "width": 1600,
+      "height": 429,
+      "strokeX": [
+        0.053,
+        0.132,
+        0.211,
+        0.37,
+        0.528,
+        0.607,
+        0.687,
+        0.845
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.165,
+        0.951
+      ]
+    },
     "timeSignature": "6/8",
     "countingFeel": "compound",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 50,
@@ -1575,9 +2925,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "셔플-Shuffle(Remake)[POD&전자책]Ex01.png",
     "imageSrc": "/strums/shuffle/ex01.png",
-    "thumbSrc": "/strums/shuffle/thumbs/ex01.webp",
     "width": 2292,
     "height": 568,
+    "thumb": {
+      "src": "/strums/shuffle/thumbs/ex01.webp",
+      "width": 960,
+      "height": 238
+    },
+    "score": {
+      "src": "/strums/shuffle/score/ex01.webp",
+      "width": 1600,
+      "height": 463,
+      "strokeX": [
+        0.053,
+        0.231,
+        0.291,
+        0.469,
+        0.528,
+        0.707,
+        0.766,
+        0.944
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.184,
+        0.968
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "swing",
     "difficulty": "intermediate",
@@ -1606,9 +2981,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "셔플-Shuffle(Remake)[POD&전자책]Ex02.png",
     "imageSrc": "/strums/shuffle/ex02.png",
-    "thumbSrc": "/strums/shuffle/thumbs/ex02.webp",
     "width": 2300,
     "height": 708,
+    "thumb": {
+      "src": "/strums/shuffle/thumbs/ex02.webp",
+      "width": 960,
+      "height": 296
+    },
+    "score": {
+      "src": "/strums/shuffle/score/ex02.webp",
+      "width": 1600,
+      "height": 597,
+      "strokeX": [
+        0.053,
+        0.231,
+        0.291,
+        0.469,
+        0.529,
+        0.707,
+        0.766,
+        0.944
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.188,
+        0.969
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "swing",
     "difficulty": "intermediate",
@@ -1637,12 +3037,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "셔플-Shuffle(Remake)[POD&전자책]Ex03.png",
     "imageSrc": "/strums/shuffle/ex03.png",
-    "thumbSrc": "/strums/shuffle/thumbs/ex03.webp",
     "width": 2308,
     "height": 558,
+    "thumb": {
+      "src": "/strums/shuffle/thumbs/ex03.webp",
+      "width": 960,
+      "height": 232
+    },
+    "score": {
+      "src": "/strums/shuffle/score/ex03.webp",
+      "width": 1600,
+      "height": 497,
+      "strokeX": [
+        0.053,
+        0.231,
+        0.291,
+        0.469,
+        0.707,
+        0.766,
+        0.944
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.191,
+        0.969
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "swing",
-    "difficulty": "advanced",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -1668,9 +3092,30 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex04",
     "originalFileName": "셔플-Shuffle(Remake)[POD&전자책]Ex04.png",
     "imageSrc": "/strums/shuffle/ex04.png",
-    "thumbSrc": "/strums/shuffle/thumbs/ex04.webp",
     "width": 2287,
     "height": 604,
+    "thumb": {
+      "src": "/strums/shuffle/thumbs/ex04.webp",
+      "width": 960,
+      "height": 254
+    },
+    "score": {
+      "src": "/strums/shuffle/score/ex04.webp",
+      "width": 1600,
+      "height": 504,
+      "strokeX": [
+        0.053,
+        0.291,
+        0.528,
+        0.766
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.184,
+        0.969
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "swing",
     "difficulty": "beginner",
@@ -1688,7 +3133,8 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
       "4/4",
       "ex04",
       "ex4"
-    ]
+    ],
+    "notes": "점(·)이 찍힌 음은 짧게 끊어 치세요."
   },
   {
     "id": "shuffle_ex05",
@@ -1699,12 +3145,36 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex05",
     "originalFileName": "셔플-Shuffle(Remake)[POD&전자책]Ex05.png",
     "imageSrc": "/strums/shuffle/ex05.png",
-    "thumbSrc": "/strums/shuffle/thumbs/ex05.webp",
     "width": 2289,
     "height": 708,
+    "thumb": {
+      "src": "/strums/shuffle/thumbs/ex05.webp",
+      "width": 960,
+      "height": 297
+    },
+    "score": {
+      "src": "/strums/shuffle/score/ex05.webp",
+      "width": 1600,
+      "height": 597,
+      "strokeX": [
+        0.053,
+        0.291,
+        0.469,
+        0.528,
+        0.707,
+        0.766,
+        0.944
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.183,
+        0.968
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "swing",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 60,
@@ -1730,9 +3200,32 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex06",
     "originalFileName": "셔플-Shuffle(Remake)[POD&전자책]Ex06.png",
     "imageSrc": "/strums/shuffle/ex06.png",
-    "thumbSrc": "/strums/shuffle/thumbs/ex06.webp",
     "width": 2282,
     "height": 552,
+    "thumb": {
+      "src": "/strums/shuffle/thumbs/ex06.webp",
+      "width": 960,
+      "height": 232
+    },
+    "score": {
+      "src": "/strums/shuffle/score/ex06.webp",
+      "width": 1600,
+      "height": 491,
+      "strokeX": [
+        0.053,
+        0.291,
+        0.469,
+        0.707,
+        0.766,
+        0.944
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.183,
+        0.97
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "swing",
     "difficulty": "intermediate",
@@ -1761,12 +3254,37 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "슬로우 고고(Slow GoGo) 주법EX01.png",
     "imageSrc": "/strums/slow-gogo/ex01.png",
-    "thumbSrc": "/strums/slow-gogo/thumbs/ex01.webp",
     "width": 2359,
     "height": 673,
+    "thumb": {
+      "src": "/strums/slow-gogo/thumbs/ex01.webp",
+      "width": 960,
+      "height": 274
+    },
+    "score": {
+      "src": "/strums/slow-gogo/score/ex01.webp",
+      "width": 1600,
+      "height": 562,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.291,
+        0.409,
+        0.531,
+        0.649,
+        0.768,
+        0.883
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.187,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 55,
@@ -1792,12 +3310,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "슬로우 고고(Slow GoGo) 주법EX02.png",
     "imageSrc": "/strums/slow-gogo/ex02.png",
-    "thumbSrc": "/strums/slow-gogo/thumbs/ex02.webp",
     "width": 2359,
     "height": 691,
+    "thumb": {
+      "src": "/strums/slow-gogo/thumbs/ex02.webp",
+      "width": 960,
+      "height": 281
+    },
+    "score": {
+      "src": "/strums/slow-gogo/score/ex02.webp",
+      "width": 1600,
+      "height": 579,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.291,
+        0.409,
+        0.472,
+        0.531,
+        0.649,
+        0.768,
+        0.883
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.187,
+        0.949
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 55,
@@ -1823,9 +3367,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "슬로우 고고(Slow GoGo) 주법EX03.png",
     "imageSrc": "/strums/slow-gogo/ex03.png",
-    "thumbSrc": "/strums/slow-gogo/thumbs/ex03.webp",
     "width": 2358,
     "height": 710,
+    "thumb": {
+      "src": "/strums/slow-gogo/thumbs/ex03.webp",
+      "width": 960,
+      "height": 289
+    },
+    "score": {
+      "src": "/strums/slow-gogo/score/ex03.webp",
+      "width": 1600,
+      "height": 596,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.29,
+        0.409,
+        0.471,
+        0.531,
+        0.59,
+        0.649,
+        0.708,
+        0.767,
+        0.882,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.187,
+        0.95
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -1854,12 +3427,41 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX01.png",
     "imageSrc": "/strums/slow-rock/ex01.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex01.webp",
     "width": 2368,
     "height": 599,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex01.webp",
+      "width": 960,
+      "height": 243
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex01.webp",
+      "width": 1600,
+      "height": 482,
+      "strokeX": [
+        0.053,
+        0.132,
+        0.226,
+        0.289,
+        0.368,
+        0.447,
+        0.526,
+        0.605,
+        0.7,
+        0.763,
+        0.842,
+        0.921
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.955
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 45,
@@ -1885,12 +3487,41 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX02.png",
     "imageSrc": "/strums/slow-rock/ex02.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex02.webp",
     "width": 2368,
     "height": 636,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex02.webp",
+      "width": 960,
+      "height": 258
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex02.webp",
+      "width": 1600,
+      "height": 514,
+      "strokeX": [
+        0.053,
+        0.131,
+        0.226,
+        0.289,
+        0.369,
+        0.447,
+        0.526,
+        0.605,
+        0.7,
+        0.763,
+        0.843,
+        0.921
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.954
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
-    "difficulty": "advanced",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 45,
@@ -1916,9 +3547,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX03.png",
     "imageSrc": "/strums/slow-rock/ex03.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex03.webp",
     "width": 2369,
     "height": 635,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex03.webp",
+      "width": 960,
+      "height": 257
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex03.webp",
+      "width": 1600,
+      "height": 514,
+      "strokeX": [
+        0.053,
+        0.092,
+        0.132,
+        0.226,
+        0.29,
+        0.369,
+        0.447,
+        0.526,
+        0.566,
+        0.606,
+        0.7,
+        0.763,
+        0.843,
+        0.922
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.954
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -1947,9 +3609,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex04",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX04.png",
     "imageSrc": "/strums/slow-rock/ex04.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex04.webp",
     "width": 2369,
     "height": 635,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex04.webp",
+      "width": 960,
+      "height": 257
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex04.webp",
+      "width": 1600,
+      "height": 514,
+      "strokeX": [
+        0.053,
+        0.132,
+        0.171,
+        0.226,
+        0.29,
+        0.369,
+        0.447,
+        0.526,
+        0.606,
+        0.645,
+        0.7,
+        0.763,
+        0.843,
+        0.922
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.954
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -1978,9 +3671,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex05",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX05.png",
     "imageSrc": "/strums/slow-rock/ex05.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex05.webp",
     "width": 2368,
     "height": 635,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex05.webp",
+      "width": 960,
+      "height": 257
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex05.webp",
+      "width": 1600,
+      "height": 513,
+      "strokeX": [
+        0.053,
+        0.131,
+        0.21,
+        0.25,
+        0.305,
+        0.368,
+        0.447,
+        0.526,
+        0.605,
+        0.684,
+        0.724,
+        0.779,
+        0.842,
+        0.921
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.955
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -2009,9 +3733,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex06",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX06.png",
     "imageSrc": "/strums/slow-rock/ex06.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex06.webp",
     "width": 2381,
     "height": 637,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex06.webp",
+      "width": 960,
+      "height": 257
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex06.webp",
+      "width": 1600,
+      "height": 513,
+      "strokeX": [
+        0.053,
+        0.092,
+        0.132,
+        0.21,
+        0.305,
+        0.369,
+        0.447,
+        0.526,
+        0.605,
+        0.645,
+        0.684,
+        0.779,
+        0.842,
+        0.921
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.951
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -2040,9 +3795,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex07",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX07.png",
     "imageSrc": "/strums/slow-rock/ex07.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex07.webp",
     "width": 2367,
     "height": 644,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex07.webp",
+      "width": 960,
+      "height": 261
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex07.webp",
+      "width": 1600,
+      "height": 513,
+      "strokeX": [
+        0.053,
+        0.092,
+        0.131,
+        0.21,
+        0.305,
+        0.368,
+        0.447,
+        0.526,
+        0.605,
+        0.684,
+        0.723,
+        0.779,
+        0.842,
+        0.921
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.166,
+        0.954
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -2071,9 +3857,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex08",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX08.png",
     "imageSrc": "/strums/slow-rock/ex08.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex08.webp",
     "width": 2369,
     "height": 636,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex08.webp",
+      "width": 960,
+      "height": 258
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex08.webp",
+      "width": 1600,
+      "height": 512,
+      "strokeX": [
+        0.053,
+        0.131,
+        0.171,
+        0.21,
+        0.305,
+        0.368,
+        0.447,
+        0.526,
+        0.566,
+        0.605,
+        0.684,
+        0.779,
+        0.842,
+        0.921
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.955
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -2102,9 +3919,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex09",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX09.png",
     "imageSrc": "/strums/slow-rock/ex09.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex09.webp",
     "width": 2372,
     "height": 638,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex09.webp",
+      "width": 960,
+      "height": 258
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex09.webp",
+      "width": 1600,
+      "height": 514,
+      "strokeX": [
+        0.053,
+        0.131,
+        0.171,
+        0.21,
+        0.305,
+        0.368,
+        0.462,
+        0.525,
+        0.604,
+        0.683,
+        0.722,
+        0.778,
+        0.841,
+        0.92
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.955
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -2133,9 +3981,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex10",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX10.png",
     "imageSrc": "/strums/slow-rock/ex10.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex10.webp",
     "width": 2370,
     "height": 636,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex10.webp",
+      "width": 960,
+      "height": 258
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex10.webp",
+      "width": 1600,
+      "height": 512,
+      "strokeX": [
+        0.053,
+        0.131,
+        0.21,
+        0.249,
+        0.305,
+        0.368,
+        0.462,
+        0.525,
+        0.604,
+        0.644,
+        0.683,
+        0.778,
+        0.841,
+        0.919
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.168,
+        0.956
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -2164,9 +4043,40 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex11",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX11.png",
     "imageSrc": "/strums/slow-rock/ex11.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex11.webp",
     "width": 2371,
     "height": 638,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex11.webp",
+      "width": 960,
+      "height": 258
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex11.webp",
+      "width": 1600,
+      "height": 513,
+      "strokeX": [
+        0.053,
+        0.131,
+        0.21,
+        0.249,
+        0.305,
+        0.368,
+        0.462,
+        0.525,
+        0.565,
+        0.604,
+        0.683,
+        0.778,
+        0.841,
+        0.919
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.167,
+        0.956
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "difficulty": "intermediate",
@@ -2195,12 +4105,46 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex12",
     "originalFileName": "슬로우 락-Slow Rock Exercise 1~4(POD&전자책용)EX12.png",
     "imageSrc": "/strums/slow-rock/ex12.png",
-    "thumbSrc": "/strums/slow-rock/thumbs/ex12.webp",
     "width": 2370,
     "height": 637,
+    "thumb": {
+      "src": "/strums/slow-rock/thumbs/ex12.webp",
+      "width": 960,
+      "height": 258
+    },
+    "score": {
+      "src": "/strums/slow-rock/score/ex12.webp",
+      "width": 1600,
+      "height": 512,
+      "strokeX": [
+        0.053,
+        0.092,
+        0.131,
+        0.21,
+        0.304,
+        0.368,
+        0.407,
+        0.462,
+        0.525,
+        0.604,
+        0.682,
+        0.722,
+        0.777,
+        0.84,
+        0.879,
+        0.919,
+        0.974
+      ],
+      "startX": 0.053,
+      "endX": 1.004,
+      "region": [
+        0.168,
+        0.957
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "triplet",
-    "difficulty": "advanced",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 45,
@@ -2226,12 +4170,34 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "칼립소-Calypso Exercise 1~3(POD&전자책용)EX01.png",
     "imageSrc": "/strums/calypso/ex01.png",
-    "thumbSrc": "/strums/calypso/thumbs/ex01.webp",
     "width": 2371,
     "height": 576,
+    "thumb": {
+      "src": "/strums/calypso/thumbs/ex01.webp",
+      "width": 960,
+      "height": 233
+    },
+    "score": {
+      "src": "/strums/calypso/score/ex01.webp",
+      "width": 1600,
+      "height": 470,
+      "strokeX": [
+        0.054,
+        0.292,
+        0.41,
+        0.648,
+        0.767
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.948
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "beginner",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 70,
@@ -2258,9 +4224,32 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "칼립소-Calypso Exercise 1~3(POD&전자책용)EX02.png",
     "imageSrc": "/strums/calypso/ex02.png",
-    "thumbSrc": "/strums/calypso/thumbs/ex02.webp",
     "width": 2371,
     "height": 577,
+    "thumb": {
+      "src": "/strums/calypso/thumbs/ex02.webp",
+      "width": 960,
+      "height": 234
+    },
+    "score": {
+      "src": "/strums/calypso/score/ex02.webp",
+      "width": 1600,
+      "height": 471,
+      "strokeX": [
+        0.054,
+        0.292,
+        0.41,
+        0.648,
+        0.767,
+        0.885
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.948
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -2290,9 +4279,33 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "칼립소-Calypso Exercise 1~3(POD&전자책용)EX03.png",
     "imageSrc": "/strums/calypso/ex03.png",
-    "thumbSrc": "/strums/calypso/thumbs/ex03.webp",
     "width": 2372,
     "height": 577,
+    "thumb": {
+      "src": "/strums/calypso/thumbs/ex03.webp",
+      "width": 960,
+      "height": 234
+    },
+    "score": {
+      "src": "/strums/calypso/score/ex03.webp",
+      "width": 1600,
+      "height": 471,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.292,
+        0.41,
+        0.648,
+        0.767,
+        0.885
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.181,
+        0.948
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -2322,9 +4335,38 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex01",
     "originalFileName": "컨트리(Country) 주법EX01.png",
     "imageSrc": "/strums/country/ex01.png",
-    "thumbSrc": "/strums/country/thumbs/ex01.webp",
     "width": 2363,
     "height": 588,
+    "thumb": {
+      "src": "/strums/country/thumbs/ex01.webp",
+      "width": 960,
+      "height": 239
+    },
+    "score": {
+      "src": "/strums/country/score/ex01.webp",
+      "width": 1600,
+      "height": 485,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.235,
+        0.294,
+        0.353,
+        0.412,
+        0.53,
+        0.645,
+        0.707,
+        0.767,
+        0.826,
+        0.885
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.188,
+        0.95
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "difficulty": "intermediate",
@@ -2353,12 +4395,43 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex02",
     "originalFileName": "컨트리(Country) 주법EX02.png",
     "imageSrc": "/strums/country/ex02.png",
-    "thumbSrc": "/strums/country/thumbs/ex02.webp",
     "width": 2361,
     "height": 601,
+    "thumb": {
+      "src": "/strums/country/thumbs/ex02.webp",
+      "width": 960,
+      "height": 244
+    },
+    "score": {
+      "src": "/strums/country/score/ex02.webp",
+      "width": 1600,
+      "height": 487,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.235,
+        0.294,
+        0.353,
+        0.412,
+        0.471,
+        0.53,
+        0.645,
+        0.707,
+        0.767,
+        0.826,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.187,
+        0.95
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "advanced",
+    "difficulty": "intermediate",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 70,
@@ -2384,12 +4457,43 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
     "displayNo": "Ex03",
     "originalFileName": "컨트리(Country) 주법EX03.png",
     "imageSrc": "/strums/country/ex03.png",
-    "thumbSrc": "/strums/country/thumbs/ex03.webp",
     "width": 2359,
     "height": 590,
+    "thumb": {
+      "src": "/strums/country/thumbs/ex03.webp",
+      "width": 960,
+      "height": 240
+    },
+    "score": {
+      "src": "/strums/country/score/ex03.webp",
+      "width": 1600,
+      "height": 524,
+      "strokeX": [
+        0.054,
+        0.173,
+        0.235,
+        0.294,
+        0.353,
+        0.412,
+        0.471,
+        0.53,
+        0.645,
+        0.708,
+        0.766,
+        0.826,
+        0.885,
+        0.944
+      ],
+      "startX": 0.054,
+      "endX": 1.004,
+      "region": [
+        0.187,
+        0.95
+      ]
+    },
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
-    "difficulty": "intermediate",
+    "difficulty": "advanced",
     "difficultySource": "auto",
     "recommendedBpm": {
       "min": 70,

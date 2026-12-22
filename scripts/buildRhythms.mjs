@@ -101,7 +101,6 @@ async function main() {
     if (stroke.accent) parts.push('accent: true');
     if (stroke.tie) parts.push('tie: true');
     if (stroke.durationSteps != null) parts.push(`durationSteps: ${stroke.durationSteps}`);
-    if (stroke.xNorm != null) parts.push(`xNorm: ${stroke.xNorm}`);
     return `{ ${parts.join(', ')} }`;
   };
 

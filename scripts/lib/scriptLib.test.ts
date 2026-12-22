@@ -86,11 +86,26 @@ describe('난이도 자동 점수 — 실제 76개 데이터', () => {
   };
 
   it('Ex 번호와 무관하게 리듬 복잡도로 판정한다', () => {
-    // 옛 규칙(Ex≤3 기초)과 반대 사례들
-    expect(levelOf('six-eight_ex08')).toBe('beginner'); // 옛 규칙: 중급
-    expect(levelOf('shuffle_ex04')).toBe('beginner'); // 4분 다운만, 옛 규칙: 중급
-    expect(levelOf('twelve-eight_ex12')).toBe('beginner'); // 옛 규칙: 응용
-    expect(levelOf('shuffle_ex03')).toBe('advanced'); // 붙임줄 + 업 비중, 옛 규칙: 기초
+    // 박마다 고르게 내려치기만 하면 셋잇단이어도 기초
+    expect(levelOf('shuffle_ex04')).toBe('beginner');
+    expect(levelOf('twelve-eight_ex12')).toBe('beginner');
+    expect(levelOf('slow-rock_ex01')).toBe('beginner');
+    // 16분음표 업이 섞이면 중급
+    expect(levelOf('six-eight_ex02')).toBe('intermediate');
+    expect(levelOf('slow-rock_ex03')).toBe('intermediate');
+    // 박 첫머리를 비우는 16비트는 응용
+    expect(levelOf('sixteen-beat-variation_ex11')).toBe('advanced');
+    expect(levelOf('country_ex03')).toBe('advanced');
+  });
+
+  it('같은 리듬 안에서 스트로크를 쪼갤수록 점수가 올라간다', () => {
+    const score = (id: string) =>
+      difficultyScore(
+        source.find((entry) => entry.id === id)!,
+        beats['twelve-eight'],
+      );
+    expect(score('twelve-eight_ex01')).toBeLessThan(score('twelve-eight_ex02'));
+    expect(score('twelve-eight_ex02')).toBeLessThan(score('twelve-eight_ex08'));
   });
 
   it('분포가 한쪽으로 쏠리지 않는다(각 등급 최소 5개)', () => {

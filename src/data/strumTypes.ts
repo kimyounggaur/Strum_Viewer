@@ -40,8 +40,8 @@ export type StrumCategory = {
   /** 카테고리 대표 느낌 (패턴별 값은 리듬에서 유도) */
   countingFeel: CountingFeel;
   tags: string[];
-  color: string;
-  accentColor: string;
+  /** 홈 타일의 박자표 배지 색 */
+  tile: { background: string; text: string };
   recommendedBpm: BpmRange;
   grid: { beatsPerBar: number; pulseNote: 'quarter' | 'dotted-quarter' };
   /** 있으면 asset 스크립트가 개수 불일치를 경고한다 */
@@ -56,8 +56,6 @@ export type Stroke = {
   accent?: boolean;
   tie?: boolean;
   durationSteps?: number;
-  /** 0..1 이미지 위 실제 x 좌표 (보정 도구로 채움) */
-  xNorm?: number;
 };
 
 export type StrumRhythm = {
@@ -71,11 +69,28 @@ export type StrumRhythm = {
   strokes: Stroke[];
   imageLeftPad?: number;
   imageRightPad?: number;
-  /** 'approx' = 악보와 다를 수 있는 근사 전사 (UI에 표시) */
+  /** 'approx' = 악보와 다를 수 있는 근사 전사 (연습 화면에 안내) */
   confidence?: 'verified' | 'approx';
   source?: 'local' | 'remote';
   /** 전사자 메모 (개발용, 화면에 표시하지 않음) */
   note?: string;
+};
+
+export type ScoreImage = { src: string; width: number; height: number };
+
+/**
+ * 연습 화면용 악보: 리듬 구간만 잘라 낸 이미지와, 악보에서 직접 잰 기호 위치.
+ * x는 모두 이 이미지 폭 기준 0..1.
+ */
+export type ScoreLayout = ScoreImage & {
+  /** rhythm.strokes와 같은 순서의 기호 중심. 악보와 데이터 개수가 다르면 빈 배열 */
+  strokeX: number[];
+  /** 첫 칸 */
+  startX: number;
+  /** 루프 끝 = 다음 바퀴 첫 칸 자리 */
+  endX: number;
+  /** 목록용 악보(한 줄 전체)에서 이 구간이 차지하는 [왼쪽, 오른쪽] */
+  region: [number, number];
 };
 
 /** prepareStrumAssets.mjs가 생성하는 매니페스트 항목 */
@@ -89,11 +104,14 @@ export type StrumPatternManifest = {
   exerciseNo: number;
   displayNo: string;
   originalFileName: string;
+  /** 원본 PNG */
   imageSrc: string;
-  /** 카드용 WebP 썸네일 (생성 실패 시 원본) */
-  thumbSrc: string;
   width: number;
   height: number;
+  /** 목록용 악보 (이미지 가공을 건너뛰면 원본) */
+  thumb: ScoreImage;
+  /** 연습 화면용 악보. 기호를 읽지 못한 악보에는 없다 */
+  score?: ScoreLayout;
   timeSignature: TimeSignature;
   countingFeel: CountingFeel;
   difficulty: Difficulty;
@@ -109,8 +127,9 @@ export type StrumPattern = StrumPatternManifest & {
   rhythm?: StrumRhythm;
 };
 
-export type SortMode = 'exercise' | 'recent' | 'favorites' | 'difficulty';
+export type SortMode = 'exercise' | 'difficulty';
 
-export type ViewMode = 'home' | 'category' | 'detail';
+/** 목록 화면이 보여줄 묶음 */
+export type ListId = StrumCategoryId | 'all' | 'favorites' | 'recent';
 
 export type Instrument = 'guitar' | 'ukulele';

@@ -5,14 +5,23 @@
     "labelKo": "16비트 변형",
     "labelEn": "16Beat Variation",
     "shortLabel": "16Beat",
-    "description": "팝, 발라드, 모던 워십에서 자주 쓰는 16분음표 기반 변형 패턴",
+    "description": "팝·발라드·워십에서 자주 쓰는 16분음표 리듬",
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "tags": ["16beat", "variation", "pop", "worship"],
-    "color": "#14b8a6",
-    "accentColor": "#f97316",
-    "recommendedBpm": { "min": 60, "max": 120, "default": 82 },
-    "grid": { "beatsPerBar": 4, "pulseNote": "quarter" },
+    "tile": {
+      "background": "#ccfbf1",
+      "text": "#115e59"
+    },
+    "recommendedBpm": {
+      "min": 60,
+      "max": 120,
+      "default": 82
+    },
+    "grid": {
+      "beatsPerBar": 4,
+      "pulseNote": "quarter"
+    },
     "expectedCount": 12
   },
   {
@@ -21,14 +30,23 @@
     "labelKo": "4분의 3박",
     "labelEn": "3/4 Strum",
     "shortLabel": "3/4",
-    "description": "왈츠 계열 곡에 어울리는 3박 스트럼 패턴",
+    "description": "왈츠처럼 세 박으로 흐르는 리듬",
     "timeSignature": "3/4",
     "countingFeel": "straight-8",
     "tags": ["3/4", "waltz"],
-    "color": "#f97316",
-    "accentColor": "#2563eb",
-    "recommendedBpm": { "min": 60, "max": 130, "default": 90 },
-    "grid": { "beatsPerBar": 3, "pulseNote": "quarter" },
+    "tile": {
+      "background": "#ffedd5",
+      "text": "#9a3412"
+    },
+    "recommendedBpm": {
+      "min": 60,
+      "max": 130,
+      "default": 90
+    },
+    "grid": {
+      "beatsPerBar": 3,
+      "pulseNote": "quarter"
+    },
     "expectedCount": 13
   },
   {
@@ -37,14 +55,23 @@
     "labelKo": "8분의 12박",
     "labelEn": "12/8 Strum",
     "shortLabel": "12/8",
-    "description": "느린 발라드와 블루스 감성에 어울리는 12/8 패턴",
+    "description": "느린 발라드와 블루스에 어울리는 리듬",
     "timeSignature": "12/8",
     "countingFeel": "compound",
     "tags": ["12/8", "triplet", "ballad"],
-    "color": "#6366f1",
-    "accentColor": "#22c55e",
-    "recommendedBpm": { "min": 45, "max": 100, "default": 66 },
-    "grid": { "beatsPerBar": 4, "pulseNote": "dotted-quarter" },
+    "tile": {
+      "background": "#e0e7ff",
+      "text": "#3730a3"
+    },
+    "recommendedBpm": {
+      "min": 45,
+      "max": 100,
+      "default": 66
+    },
+    "grid": {
+      "beatsPerBar": 4,
+      "pulseNote": "dotted-quarter"
+    },
     "expectedCount": 16
   },
   {
@@ -53,14 +80,23 @@
     "labelKo": "8분의 6박",
     "labelEn": "6/8 Strum",
     "shortLabel": "6/8",
-    "description": "두 박 큰 흐름으로 연습하기 좋은 6/8 스트럼",
+    "description": "크게 두 박으로 흐르는 리듬",
     "timeSignature": "6/8",
     "countingFeel": "compound",
     "tags": ["6/8", "triplet"],
-    "color": "#0ea5e9",
-    "accentColor": "#f59e0b",
-    "recommendedBpm": { "min": 50, "max": 120, "default": 76 },
-    "grid": { "beatsPerBar": 2, "pulseNote": "dotted-quarter" },
+    "tile": {
+      "background": "#e0f2fe",
+      "text": "#075985"
+    },
+    "recommendedBpm": {
+      "min": 50,
+      "max": 120,
+      "default": 76
+    },
+    "grid": {
+      "beatsPerBar": 2,
+      "pulseNote": "dotted-quarter"
+    },
     "expectedCount": 8
   },
   {
@@ -69,14 +105,23 @@
     "labelKo": "셔플",
     "labelEn": "Shuffle",
     "shortLabel": "Shuffle",
-    "description": "스윙감 있는 셔플 리듬 패턴",
+    "description": "통통 튀는 스윙 느낌의 리듬",
     "timeSignature": "4/4",
     "countingFeel": "swing",
     "tags": ["shuffle", "swing"],
-    "color": "#a855f7",
-    "accentColor": "#eab308",
-    "recommendedBpm": { "min": 60, "max": 140, "default": 96 },
-    "grid": { "beatsPerBar": 4, "pulseNote": "quarter" },
+    "tile": {
+      "background": "#f3e8ff",
+      "text": "#6b21a8"
+    },
+    "recommendedBpm": {
+      "min": 60,
+      "max": 140,
+      "default": 96
+    },
+    "grid": {
+      "beatsPerBar": 4,
+      "pulseNote": "quarter"
+    },
     "expectedCount": 6
   },
   {
@@ -85,14 +130,23 @@
     "labelKo": "슬로우 고고",
     "labelEn": "Slow GoGo",
     "shortLabel": "Slow GoGo",
-    "description": "느린 템포의 안정적인 4/4 고고 패턴",
+    "description": "느리고 안정적인 4박 리듬",
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "tags": ["slow", "gogo"],
-    "color": "#22c55e",
-    "accentColor": "#ef4444",
-    "recommendedBpm": { "min": 55, "max": 105, "default": 74 },
-    "grid": { "beatsPerBar": 4, "pulseNote": "quarter" },
+    "tile": {
+      "background": "#dcfce7",
+      "text": "#166534"
+    },
+    "recommendedBpm": {
+      "min": 55,
+      "max": 105,
+      "default": 74
+    },
+    "grid": {
+      "beatsPerBar": 4,
+      "pulseNote": "quarter"
+    },
     "expectedCount": 3
   },
   {
@@ -101,14 +155,23 @@
     "labelKo": "슬로우 락",
     "labelEn": "Slow Rock",
     "shortLabel": "Slow Rock",
-    "description": "셋잇단음표 흐름과 긴 호흡을 익히는 슬로우 락 패턴",
+    "description": "셋잇단음표로 길게 흐르는 리듬",
     "timeSignature": "4/4",
     "countingFeel": "triplet",
     "tags": ["slow rock", "triplet"],
-    "color": "#334155",
-    "accentColor": "#fb7185",
-    "recommendedBpm": { "min": 45, "max": 95, "default": 64 },
-    "grid": { "beatsPerBar": 4, "pulseNote": "quarter" },
+    "tile": {
+      "background": "#e2e8f0",
+      "text": "#1e293b"
+    },
+    "recommendedBpm": {
+      "min": 45,
+      "max": 95,
+      "default": 64
+    },
+    "grid": {
+      "beatsPerBar": 4,
+      "pulseNote": "quarter"
+    },
     "expectedCount": 12
   },
   {
@@ -117,14 +180,23 @@
     "labelKo": "칼립소",
     "labelEn": "Calypso",
     "shortLabel": "Calypso",
-    "description": "싱코페이션과 업스트로크 감각을 익히는 칼립소 패턴",
+    "description": "엇박과 업스트로크를 익히는 리듬",
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "tags": ["calypso", "latin", "syncopation"],
-    "color": "#f43f5e",
-    "accentColor": "#06b6d4",
-    "recommendedBpm": { "min": 70, "max": 140, "default": 104 },
-    "grid": { "beatsPerBar": 4, "pulseNote": "quarter" },
+    "tile": {
+      "background": "#ffe4e6",
+      "text": "#9f1239"
+    },
+    "recommendedBpm": {
+      "min": 70,
+      "max": 140,
+      "default": 104
+    },
+    "grid": {
+      "beatsPerBar": 4,
+      "pulseNote": "quarter"
+    },
     "expectedCount": 3
   },
   {
@@ -133,14 +205,23 @@
     "labelKo": "컨트리",
     "labelEn": "Country",
     "shortLabel": "Country",
-    "description": "경쾌한 다운/업 흐름과 악센트를 연습하는 컨트리 패턴",
+    "description": "다운·업을 빠르게 오가는 경쾌한 리듬",
     "timeSignature": "4/4",
     "countingFeel": "straight-16",
     "tags": ["country", "accent"],
-    "color": "#ca8a04",
-    "accentColor": "#16a34a",
-    "recommendedBpm": { "min": 70, "max": 150, "default": 112 },
-    "grid": { "beatsPerBar": 4, "pulseNote": "quarter" },
+    "tile": {
+      "background": "#fef3c7",
+      "text": "#854d0e"
+    },
+    "recommendedBpm": {
+      "min": 70,
+      "max": 150,
+      "default": 112
+    },
+    "grid": {
+      "beatsPerBar": 4,
+      "pulseNote": "quarter"
+    },
     "expectedCount": 3
   }
 ]

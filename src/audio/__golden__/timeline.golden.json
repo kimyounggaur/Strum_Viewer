@@ -792,7 +792,7 @@
       {
         "index": 5,
         "step": 14,
-        "dir": "up",
+        "dir": "down",
         "t": 2.56097561
       },
       {
@@ -818,13 +818,13 @@
       {
         "index": 1,
         "step": 2,
-        "dir": "up",
+        "dir": "down",
         "t": 0.666666667
       },
       {
         "index": 2,
         "step": 4,
-        "dir": "up",
+        "dir": "down",
         "t": 1.333333333
       },
       {
@@ -836,13 +836,13 @@
       {
         "index": 4,
         "step": 8,
-        "dir": "up",
+        "dir": "down",
         "t": 2.666666667
       },
       {
         "index": 5,
         "step": 10,
-        "dir": "up",
+        "dir": "down",
         "t": 3.333333333
       }
     ]
@@ -1074,7 +1074,7 @@
       {
         "index": 1,
         "step": 1,
-        "dir": "up",
+        "dir": "down",
         "t": 0.333333333
       },
       {
@@ -1086,7 +1086,7 @@
       {
         "index": 3,
         "step": 3,
-        "dir": "up",
+        "dir": "down",
         "t": 1
       },
       {
@@ -1098,7 +1098,7 @@
       {
         "index": 5,
         "step": 5,
-        "dir": "up",
+        "dir": "down",
         "t": 1.666666667
       },
       {
@@ -1110,7 +1110,7 @@
       {
         "index": 7,
         "step": 7,
-        "dir": "up",
+        "dir": "down",
         "t": 2.333333333
       },
       {
@@ -1122,7 +1122,7 @@
       {
         "index": 9,
         "step": 9,
-        "dir": "up",
+        "dir": "down",
         "t": 3
       },
       {
@@ -1134,7 +1134,7 @@
       {
         "index": 11,
         "step": 11,
-        "dir": "up",
+        "dir": "down",
         "t": 3.666666667
       }
     ]
@@ -1421,47 +1421,65 @@
         "index": 1,
         "step": 1,
         "dir": "down",
-        "t": 0.222222222
+        "t": 0.111111111
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.444444444
+        "t": 0.222222222
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.444444444
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.666666667
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 7,
+        "dir": "down",
+        "t": 0.777777778
+      },
+      {
+        "index": 6,
+        "step": 8,
         "dir": "down",
         "t": 0.888888889
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 7,
+        "step": 10,
         "dir": "down",
         "t": 1.111111111
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.333333333
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 13,
+        "dir": "down",
+        "t": 1.444444444
+      },
+      {
+        "index": 10,
+        "step": 14,
         "dir": "down",
         "t": 1.555555556
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 11,
+        "step": 16,
         "dir": "down",
         "t": 1.777777778
       }
@@ -1481,49 +1499,67 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.222222222
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
+        "dir": "down",
+        "t": 0.333333333
+      },
+      {
+        "index": 3,
+        "step": 4,
         "dir": "down",
         "t": 0.444444444
       },
       {
-        "index": 3,
-        "step": 3,
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.666666667
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 0.888888889
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 9,
+        "dir": "down",
+        "t": 1
+      },
+      {
+        "index": 7,
+        "step": 10,
         "dir": "down",
         "t": 1.111111111
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.333333333
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 14,
         "dir": "down",
         "t": 1.555555556
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 15,
+        "dir": "down",
+        "t": 1.666666667
+      },
+      {
+        "index": 11,
+        "step": 16,
         "dir": "down",
         "t": 1.777777778
       }
@@ -1543,51 +1579,69 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.222222222
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 4,
         "dir": "down",
         "t": 0.444444444
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 5,
+        "dir": "down",
+        "t": 0.555555556
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.666666667
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 0.888888889
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.111111111
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 11,
+        "dir": "down",
+        "t": 1.222222222
+      },
+      {
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.333333333
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 14,
         "dir": "down",
         "t": 1.555555556
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 16,
         "dir": "down",
         "t": 1.777777778
+      },
+      {
+        "index": 11,
+        "step": 17,
+        "dir": "down",
+        "t": 1.888888889
       }
     ]
   },
@@ -1685,67 +1739,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 4,
         "dir": "down",
         "t": 0.606060606
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
         "index": 4,
-        "step": 4,
+        "step": 7,
         "dir": "up",
-        "t": 1.212121212
+        "t": 1.060606061
       },
       {
         "index": 5,
-        "step": 5,
+        "step": 8,
+        "dir": "down",
+        "t": 1.212121212
+      },
+      {
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 16,
         "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 10,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 11,
+        "step": 19,
         "dir": "up",
+        "t": 2.878787879
+      },
+      {
+        "index": 12,
+        "step": 20,
+        "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -1765,67 +1831,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 4,
         "dir": "down",
         "t": 0.606060606
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
         "index": 4,
-        "step": 4,
-        "dir": "up",
+        "step": 8,
+        "dir": "down",
         "t": 1.212121212
       },
       {
         "index": 5,
-        "step": 5,
+        "step": 9,
+        "dir": "up",
+        "t": 1.363636364
+      },
+      {
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 16,
         "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 10,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
-        "dir": "up",
+        "index": 11,
+        "step": 20,
+        "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 12,
+        "step": 21,
+        "dir": "up",
+        "t": 3.181818182
+      },
+      {
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -1845,69 +1923,81 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 4,
         "dir": "down",
         "t": 0.606060606
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
         "index": 4,
-        "step": 4,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
         "index": 5,
-        "step": 5,
-        "dir": "up",
+        "step": 10,
+        "dir": "down",
         "t": 1.515151515
       },
       {
         "index": 6,
-        "step": 6,
+        "step": 11,
+        "dir": "up",
+        "t": 1.666666667
+      },
+      {
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 16,
         "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 10,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 11,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
-        "dir": "up",
+        "index": 12,
+        "step": 22,
+        "dir": "down",
         "t": 3.333333333
+      },
+      {
+        "index": 13,
+        "step": 23,
+        "dir": "up",
+        "t": 3.484848485
       }
     ]
   },
@@ -1927,65 +2017,77 @@
         "index": 1,
         "step": 1,
         "dir": "up",
-        "t": 0.303030303
+        "t": 0.151515152
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.606060606
+        "t": 0.303030303
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 13,
         "dir": "up",
+        "t": 1.96969697
+      },
+      {
+        "index": 9,
+        "step": 14,
+        "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 16,
         "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -2005,67 +2107,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
         "dir": "up",
-        "t": 0.606060606
+        "t": 0.454545455
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 15,
         "dir": "up",
+        "t": 2.272727273
+      },
+      {
+        "index": 10,
+        "step": 16,
+        "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -2085,67 +2199,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
-        "dir": "up",
+        "step": 4,
+        "dir": "down",
         "t": 0.606060606
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 5,
+        "dir": "up",
+        "t": 0.757575758
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
-        "dir": "up",
+        "index": 9,
+        "step": 16,
+        "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 10,
+        "step": 17,
+        "dir": "up",
+        "t": 2.575757576
+      },
+      {
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -2165,67 +2291,91 @@
       },
       {
         "index": 1,
-        "step": 1,
-        "dir": "up",
+        "step": 2,
+        "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
+        "dir": "up",
+        "t": 0.454545455
+      },
+      {
+        "index": 3,
+        "step": 4,
         "dir": "down",
         "t": 0.606060606
       },
       {
-        "index": 3,
-        "step": 3,
+        "index": 4,
+        "step": 5,
+        "dir": "up",
+        "t": 0.757575758
+      },
+      {
+        "index": 5,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 6,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 7,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
-        "dir": "up",
+        "index": 9,
+        "step": 14,
+        "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 15,
+        "dir": "up",
+        "t": 2.272727273
+      },
+      {
+        "index": 11,
+        "step": 16,
         "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 12,
+        "step": 17,
+        "dir": "up",
+        "t": 2.575757576
+      },
+      {
+        "index": 13,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 14,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 15,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -2247,65 +2397,89 @@
         "index": 1,
         "step": 1,
         "dir": "up",
-        "t": 0.303030303
+        "t": 0.151515152
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.606060606
+        "t": 0.303030303
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 7,
         "dir": "up",
+        "t": 1.060606061
+      },
+      {
+        "index": 6,
+        "step": 8,
+        "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 7,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 13,
         "dir": "up",
+        "t": 1.96969697
+      },
+      {
+        "index": 10,
+        "step": 14,
+        "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 11,
+        "step": 16,
         "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 12,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 13,
+        "step": 19,
         "dir": "up",
+        "t": 2.878787879
+      },
+      {
+        "index": 14,
+        "step": 20,
+        "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 15,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -2325,68 +2499,92 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
         "dir": "up",
-        "t": 0.606060606
+        "t": 0.454545455
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 9,
         "dir": "up",
+        "t": 1.363636364
+      },
+      {
+        "index": 7,
+        "step": 10,
+        "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 15,
         "dir": "up",
+        "t": 2.272727273
+      },
+      {
+        "index": 11,
+        "step": 16,
+        "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 12,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 13,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 14,
+        "step": 21,
         "dir": "up",
+        "t": 3.181818182
+      },
+      {
+        "index": 15,
+        "step": 22,
+        "dir": "down",
         "t": 3.333333333
       }
     ]
@@ -2405,69 +2603,93 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
-        "dir": "up",
+        "step": 4,
+        "dir": "down",
         "t": 0.606060606
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 5,
+        "dir": "up",
+        "t": 0.757575758
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
-        "dir": "up",
+        "index": 6,
+        "step": 10,
+        "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 11,
+        "dir": "up",
+        "t": 1.666666667
+      },
+      {
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
-        "dir": "up",
+        "index": 10,
+        "step": 16,
+        "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 17,
+        "dir": "up",
+        "t": 2.575757576
+      },
+      {
+        "index": 12,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 13,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
-        "dir": "up",
+        "index": 14,
+        "step": 22,
+        "dir": "down",
         "t": 3.333333333
+      },
+      {
+        "index": 15,
+        "step": 23,
+        "dir": "up",
+        "t": 3.484848485
       }
     ]
   },
@@ -2485,32 +2707,44 @@
       },
       {
         "index": 1,
+        "step": 2,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 2,
         "step": 3,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 2,
+        "index": 3,
         "step": 5,
-        "dir": "up",
+        "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 3,
+        "index": 4,
         "step": 6,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 4,
+        "index": 5,
+        "step": 8,
+        "dir": "down",
+        "t": 2.424242424
+      },
+      {
+        "index": 6,
         "step": 9,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 5,
+        "index": 7,
         "step": 11,
-        "dir": "up",
+        "dir": "down",
         "t": 3.333333333
       }
     ]
@@ -2531,65 +2765,89 @@
         "index": 1,
         "step": 1,
         "dir": "up",
-        "t": 0.303030303
+        "t": 0.151515152
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.606060606
+        "t": 0.303030303
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 7,
         "dir": "up",
+        "t": 1.060606061
+      },
+      {
+        "index": 6,
+        "step": 8,
+        "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 7,
+        "step": 10,
         "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 13,
         "dir": "up",
+        "t": 1.96969697
+      },
+      {
+        "index": 10,
+        "step": 14,
+        "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 11,
+        "step": 16,
         "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 12,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 13,
+        "step": 19,
         "dir": "up",
+        "t": 2.878787879
+      },
+      {
+        "index": 14,
+        "step": 20,
+        "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 15,
+        "step": 22,
         "dir": "down",
         "t": 3.333333333
       }
@@ -2609,68 +2867,92 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
         "dir": "up",
-        "t": 0.606060606
+        "t": 0.454545455
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 9,
         "dir": "up",
+        "t": 1.363636364
+      },
+      {
+        "index": 7,
+        "step": 10,
+        "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 15,
         "dir": "up",
+        "t": 2.272727273
+      },
+      {
+        "index": 11,
+        "step": 16,
+        "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 12,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 13,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 14,
+        "step": 21,
         "dir": "up",
+        "t": 3.181818182
+      },
+      {
+        "index": 15,
+        "step": 22,
+        "dir": "down",
         "t": 3.333333333
       }
     ]
@@ -2689,69 +2971,93 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.303030303
       },
       {
         "index": 2,
-        "step": 2,
-        "dir": "up",
+        "step": 4,
+        "dir": "down",
         "t": 0.606060606
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 5,
+        "dir": "up",
+        "t": 0.757575758
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.212121212
       },
       {
-        "index": 5,
-        "step": 5,
-        "dir": "up",
+        "index": 6,
+        "step": 10,
+        "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 11,
+        "dir": "up",
+        "t": 1.666666667
+      },
+      {
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 14,
         "dir": "down",
         "t": 2.121212121
       },
       {
-        "index": 8,
-        "step": 8,
-        "dir": "up",
+        "index": 10,
+        "step": 16,
+        "dir": "down",
         "t": 2.424242424
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 17,
+        "dir": "up",
+        "t": 2.575757576
+      },
+      {
+        "index": 12,
+        "step": 18,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 13,
+        "step": 20,
         "dir": "down",
         "t": 3.03030303
       },
       {
-        "index": 11,
-        "step": 11,
-        "dir": "up",
+        "index": 14,
+        "step": 22,
+        "dir": "down",
         "t": 3.333333333
+      },
+      {
+        "index": 15,
+        "step": 23,
+        "dir": "up",
+        "t": 3.484848485
       }
     ]
   },
@@ -2769,32 +3075,44 @@
       },
       {
         "index": 1,
+        "step": 2,
+        "dir": "down",
+        "t": 0.606060606
+      },
+      {
+        "index": 2,
         "step": 3,
         "dir": "down",
         "t": 0.909090909
       },
       {
-        "index": 2,
+        "index": 3,
         "step": 5,
-        "dir": "up",
+        "dir": "down",
         "t": 1.515151515
       },
       {
-        "index": 3,
+        "index": 4,
         "step": 6,
         "dir": "down",
         "t": 1.818181818
       },
       {
-        "index": 4,
+        "index": 5,
+        "step": 8,
+        "dir": "down",
+        "t": 2.424242424
+      },
+      {
+        "index": 6,
         "step": 9,
         "dir": "down",
         "t": 2.727272727
       },
       {
-        "index": 5,
+        "index": 7,
         "step": 11,
-        "dir": "up",
+        "dir": "down",
         "t": 3.333333333
       }
     ]
@@ -3469,9 +3787,9 @@
       },
       {
         "index": 3,
-        "step": 4,
-        "dir": "down",
-        "t": 1.25
+        "step": 5,
+        "dir": "up",
+        "t": 1.65625
       },
       {
         "index": 4,
@@ -3508,7 +3826,7 @@
       {
         "index": 2,
         "step": 4,
-        "dir": "up",
+        "dir": "down",
         "t": 0.810810811
       },
       {
@@ -3532,7 +3850,7 @@
       {
         "index": 6,
         "step": 12,
-        "dir": "up",
+        "dir": "down",
         "t": 2.432432432
       },
       {
@@ -3564,7 +3882,7 @@
       {
         "index": 2,
         "step": 4,
-        "dir": "up",
+        "dir": "down",
         "t": 0.810810811
       },
       {
@@ -3576,7 +3894,7 @@
       {
         "index": 4,
         "step": 7,
-        "dir": "down",
+        "dir": "up",
         "t": 1.418918919
       },
       {
@@ -3594,7 +3912,7 @@
       {
         "index": 7,
         "step": 12,
-        "dir": "up",
+        "dir": "down",
         "t": 2.432432432
       },
       {
@@ -3861,65 +4179,77 @@
         "index": 1,
         "step": 1,
         "dir": "up",
-        "t": 0.3125
+        "t": 0.15625
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.625
+        "t": 0.3125
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.625
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 13,
         "dir": "up",
+        "t": 2.03125
+      },
+      {
+        "index": 9,
+        "step": 14,
+        "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 16,
         "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -3939,67 +4269,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.3125
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
         "dir": "up",
-        "t": 0.625
+        "t": 0.46875
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.625
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 15,
         "dir": "up",
+        "t": 2.34375
+      },
+      {
+        "index": 10,
+        "step": 16,
+        "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4019,67 +4361,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.3125
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 4,
         "dir": "down",
         "t": 0.625
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 5,
         "dir": "up",
-        "t": 0.9375
+        "t": 0.78125
       },
       {
         "index": 4,
-        "step": 4,
+        "step": 6,
+        "dir": "down",
+        "t": 0.9375
+      },
+      {
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 16,
         "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 10,
+        "step": 17,
         "dir": "up",
+        "t": 2.65625
+      },
+      {
+        "index": 11,
+        "step": 18,
+        "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4101,65 +4455,77 @@
         "index": 1,
         "step": 1,
         "dir": "up",
-        "t": 0.3125
+        "t": 0.15625
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.625
+        "t": 0.3125
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.625
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
-        "dir": "up",
+        "index": 8,
+        "step": 14,
+        "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 15,
+        "dir": "up",
+        "t": 2.34375
+      },
+      {
+        "index": 10,
+        "step": 16,
         "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4181,65 +4547,77 @@
         "index": 1,
         "step": 1,
         "dir": "up",
-        "t": 0.3125
+        "t": 0.15625
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.625
+        "t": 0.3125
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.625
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
-        "dir": "up",
+        "index": 8,
+        "step": 14,
+        "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 16,
         "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 10,
+        "step": 17,
+        "dir": "up",
+        "t": 2.65625
+      },
+      {
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4259,67 +4637,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.3125
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
         "dir": "up",
-        "t": 0.625
+        "t": 0.46875
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.625
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 13,
         "dir": "up",
+        "t": 2.03125
+      },
+      {
+        "index": 9,
+        "step": 14,
+        "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 16,
         "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4339,67 +4729,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.3125
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 3,
         "dir": "up",
-        "t": 0.625
+        "t": 0.46875
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.625
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
-        "dir": "up",
+        "index": 8,
+        "step": 14,
+        "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 16,
         "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 10,
+        "step": 17,
+        "dir": "up",
+        "t": 2.65625
+      },
+      {
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4419,67 +4821,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.3125
       },
       {
         "index": 2,
-        "step": 2,
+        "step": 4,
         "dir": "down",
         "t": 0.625
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 5,
         "dir": "up",
-        "t": 0.9375
+        "t": 0.78125
       },
       {
         "index": 4,
-        "step": 4,
+        "step": 6,
+        "dir": "down",
+        "t": 0.9375
+      },
+      {
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 14,
         "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 9,
+        "step": 15,
         "dir": "up",
+        "t": 2.34375
+      },
+      {
+        "index": 10,
+        "step": 16,
+        "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4499,67 +4913,79 @@
       },
       {
         "index": 1,
-        "step": 1,
+        "step": 2,
         "dir": "down",
         "t": 0.3125
       },
       {
         "index": 2,
-        "step": 2,
-        "dir": "up",
+        "step": 4,
+        "dir": "down",
         "t": 0.625
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 5,
+        "dir": "up",
+        "t": 0.78125
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 10,
         "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 7,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 8,
+        "step": 13,
         "dir": "up",
+        "t": 2.03125
+      },
+      {
+        "index": 9,
+        "step": 14,
+        "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
+        "index": 10,
+        "step": 16,
         "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
+        "index": 12,
+        "step": 20,
         "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 13,
+        "step": 22,
         "dir": "down",
         "t": 3.4375
       }
@@ -4581,67 +5007,97 @@
         "index": 1,
         "step": 1,
         "dir": "up",
-        "t": 0.3125
+        "t": 0.15625
       },
       {
         "index": 2,
         "step": 2,
         "dir": "down",
-        "t": 0.625
+        "t": 0.3125
       },
       {
         "index": 3,
-        "step": 3,
+        "step": 4,
+        "dir": "down",
+        "t": 0.625
+      },
+      {
+        "index": 4,
+        "step": 6,
         "dir": "down",
         "t": 0.9375
       },
       {
-        "index": 4,
-        "step": 4,
+        "index": 5,
+        "step": 8,
         "dir": "down",
         "t": 1.25
       },
       {
-        "index": 5,
-        "step": 5,
+        "index": 6,
+        "step": 9,
         "dir": "up",
+        "t": 1.40625
+      },
+      {
+        "index": 7,
+        "step": 10,
+        "dir": "down",
         "t": 1.5625
       },
       {
-        "index": 6,
-        "step": 6,
+        "index": 8,
+        "step": 12,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 7,
-        "step": 7,
+        "index": 9,
+        "step": 14,
         "dir": "down",
         "t": 2.1875
       },
       {
-        "index": 8,
-        "step": 8,
-        "dir": "up",
+        "index": 10,
+        "step": 16,
+        "dir": "down",
         "t": 2.5
       },
       {
-        "index": 9,
-        "step": 9,
+        "index": 11,
+        "step": 17,
+        "dir": "up",
+        "t": 2.65625
+      },
+      {
+        "index": 12,
+        "step": 18,
         "dir": "down",
         "t": 2.8125
       },
       {
-        "index": 10,
-        "step": 10,
-        "dir": "up",
+        "index": 13,
+        "step": 20,
+        "dir": "down",
         "t": 3.125
       },
       {
-        "index": 11,
-        "step": 11,
+        "index": 14,
+        "step": 21,
         "dir": "up",
+        "t": 3.28125
+      },
+      {
+        "index": 15,
+        "step": 22,
+        "dir": "down",
         "t": 3.4375
+      },
+      {
+        "index": 16,
+        "step": 23,
+        "dir": "up",
+        "t": 3.59375
       }
     ]
   },
@@ -4969,48 +5425,72 @@
       },
       {
         "index": 2,
-        "step": 4,
-        "dir": "down",
-        "t": 0.535714286
+        "step": 3,
+        "dir": "up",
+        "t": 0.401785714
       },
       {
         "index": 3,
+        "step": 4,
+        "dir": "up",
+        "t": 0.535714286
+      },
+      {
+        "index": 4,
+        "step": 5,
+        "dir": "up",
+        "t": 0.669642857
+      },
+      {
+        "index": 5,
         "step": 6,
         "dir": "down",
         "t": 0.803571429
       },
       {
-        "index": 4,
+        "index": 6,
         "step": 7,
         "dir": "up",
         "t": 0.9375
       },
       {
-        "index": 5,
+        "index": 7,
         "step": 8,
         "dir": "down",
         "t": 1.071428571
       },
       {
-        "index": 6,
+        "index": 8,
         "step": 10,
         "dir": "down",
         "t": 1.339285714
       },
       {
-        "index": 7,
+        "index": 9,
+        "step": 11,
+        "dir": "up",
+        "t": 1.473214286
+      },
+      {
+        "index": 10,
         "step": 12,
-        "dir": "down",
+        "dir": "up",
         "t": 1.607142857
       },
       {
-        "index": 8,
+        "index": 11,
+        "step": 13,
+        "dir": "up",
+        "t": 1.741071429
+      },
+      {
+        "index": 12,
         "step": 14,
         "dir": "down",
         "t": 1.875
       },
       {
-        "index": 9,
+        "index": 13,
         "step": 15,
         "dir": "up",
         "t": 2.008928571

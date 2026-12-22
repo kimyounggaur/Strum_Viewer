@@ -11,7 +11,6 @@ import {
   progressToStep,
   secPerBeat,
   stepToTime,
-  strokeXNorm,
 } from './rhythm';
 
 // scripts/testRhythm.mjs(삭제됨)의 검증을 Vitest로 이식한 것.
@@ -98,13 +97,6 @@ describe('2마디 3/4 (8분음표 그리드)', () => {
 
   it('step 6은 둘째 마디 첫 박', () => {
     expect(stepToTime(6, twoBarWaltz, bpm)).toBeCloseTo(3 * (60 / 90), 9);
-  });
-
-  it('strokeXNorm은 pads 사이를 step 비율로 보간', () => {
-    expect(strokeXNorm({ step: 10, dir: 'up' }, twoBarWaltz)).toBeCloseTo(
-      0.2 + (0.88 - 0.2) * (10 / 11),
-      9,
-    );
   });
 
   it('박 라벨은 마디마다 1부터 다시 센다', () => {

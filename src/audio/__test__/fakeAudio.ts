@@ -108,7 +108,7 @@ export function makePattern(
     displayNo: 'Ex01',
     originalFileName: 'test.png',
     imageSrc: '/test.png',
-    thumbSrc: '/test.png',
+    thumb: { src: '/test.png', width: 100, height: 25 },
     width: 100,
     height: 20,
     timeSignature: '4/4',

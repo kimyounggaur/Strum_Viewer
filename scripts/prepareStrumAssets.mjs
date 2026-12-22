@@ -1,6 +1,10 @@
 /**
- * `스트럼 Source/`의 PNG를 스캔해 public/strums/{categoryId}/exNN.png로 복사하고,
- * 썸네일(WebP)과 src/data/strumPatterns.generated.ts(매니페스트)를 만든다.
+ * `스트럼 Source/`의 PNG를 스캔해 public/strums/{categoryId}/ 아래에
+ *   exNN.png         원본
+ *   thumbs/exNN.webp 목록용 악보 (한 줄 전체)
+ *   score/exNN.webp  연습 화면용 악보 (리듬 구간만 크게)
+ * 를 만들고, 기호 위치까지 담은 매니페스트 src/data/strumPatterns.generated.ts를 쓴다.
+ * 악보의 스트로크 기호를 읽어 리듬 데이터와 다르면 경고한다.
  *
  * 입력(원본):
  *   src/data/categories.json          카테고리 정의 (앱과 공용)
@@ -8,14 +12,16 @@
  *   src/data/patterns.overrides.json  패턴별 수동 메타 (난이도·메모·태그)
  *
  * 옵션:
- *   --strict     카테고리별 expectedCount 불일치·리듬 누락을 오류로 처리
- *   --no-thumbs  썸네일 생성을 건너뜀 (thumbSrc = 원본)
+ *   --strict     카테고리별 expectedCount 불일치·리듬 누락·악보와 다른 데이터를 오류로 처리
+ *   --no-images  이미지 가공을 건너뜀 (목록·연습 화면 모두 원본 PNG 사용)
  */
 import { copyFile, mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { extractExerciseNo, readPngSize } from './lib/png.mjs';
 import { countingFeelOf, difficultyFromScore, difficultyScore } from './lib/rhythmMeta.mjs';
+import { loadScore, writeScoreImage } from './lib/scoreImage.mjs';
+import { cropFor, matchRhythm, readInk, readSymbols } from './lib/scoreLayout.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.resolve(__dirname, '..');
@@ -25,8 +31,10 @@ const dataTarget = path.join(projectRoot, 'src', 'data', 'strumPatterns.generate
 
 const args = new Set(process.argv.slice(2));
 const strict = args.has('--strict');
-const withThumbs = !args.has('--no-thumbs');
-const THUMB_WIDTH = 640;
+const withImages = !args.has('--no-images');
+const THUMB_WIDTH = 960;
+const SCORE_WIDTH = 1600;
+const CONCURRENCY = 4;
 
 const readJson = async (file, fallback) => {
   try {
@@ -39,20 +47,77 @@ const readJson = async (file, fallback) => {
 
 const pad2 = (no) => String(no).padStart(2, '0');
 
-async function loadThumbnailer() {
-  if (!withThumbs) return null;
+async function loadSharp() {
+  if (!withImages) return null;
   try {
     const { default: sharp } = await import('sharp');
-    return async (input, output) => {
-      await sharp(input)
-        .resize({ width: THUMB_WIDTH, withoutEnlargement: true })
-        .webp({ quality: 82 })
-        .toFile(output);
-    };
+    return sharp;
   } catch {
-    console.warn('⚠ sharp를 불러올 수 없어 썸네일 없이 진행합니다 (thumbSrc = 원본 PNG).');
+    console.warn('⚠ sharp를 불러올 수 없어 이미지 가공 없이 진행합니다 (원본 PNG 사용).');
     return null;
   }
+}
+
+/** 순서를 지키면서 최대 limit개씩 동시에 처리한다. */
+async function mapLimit(items, limit, run) {
+  const results = new Array(items.length);
+  let next = 0;
+  const worker = async () => {
+    while (next < items.length) {
+      const index = next;
+      next += 1;
+      results[index] = await run(items[index]);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+  return results;
+}
+
+const round3 = (value) => Math.round(value * 1000) / 1000;
+
+/**
+ * 악보 한 장을 가공한다: 기호를 읽어 리듬과 비교하고, 목록용·연습용 이미지를 만든다.
+ * 기호를 못 읽으면 연습용 이미지는 만들지 않는다(앱이 원본으로 대신한다).
+ */
+async function processScore(sharp, { sourcePath, targetDir, fileStem, rhythm, beatsPerBar }) {
+  const image = await readInk(sharp, sourcePath);
+  const symbols = readSymbols(image);
+  const match = symbols && rhythm ? matchRhythm(symbols, rhythm, beatsPerBar) : null;
+  const crop = match ? cropFor(image, symbols, match) : null;
+  const pixels = await loadScore(sharp, sourcePath, symbols);
+
+  const thumb = await writeScoreImage(
+    sharp,
+    pixels,
+    path.join(targetDir, 'thumbs', `${fileStem}.webp`),
+    { left: 0, right: 1, top: 0, bottom: crop?.cleanBottom ?? 1 },
+    THUMB_WIDTH,
+  );
+  if (!crop) return { thumb, issues: symbols ? [] : ['악보에서 스트로크 기호를 찾지 못했습니다'] };
+
+  const score = await writeScoreImage(
+    sharp,
+    pixels,
+    path.join(targetDir, 'score', `${fileStem}.webp`),
+    crop,
+    SCORE_WIDTH,
+  );
+  const toCrop = (x) => round3((x - crop.left) / (crop.right - crop.left));
+  return {
+    thumb,
+    score: {
+      ...score,
+      // 데이터와 개수가 다르면 위치를 믿을 수 없으므로 비워 둔다(앱이 고르게 나눈다).
+      strokeX:
+        symbols.strokes.length === rhythm.strokes.length
+          ? symbols.strokes.map((symbol) => toCrop(symbol.x))
+          : [],
+      startX: toCrop(match.startX),
+      endX: toCrop(match.endX),
+      region: [round3(crop.left), round3(crop.right)],
+    },
+    issues: match.issues,
+  };
 }
 
 async function writePlaceholder() {
@@ -76,7 +141,7 @@ async function main() {
     {},
   );
   const rhythmById = new Map(rhythmList.map((entry) => [entry.id, entry]));
-  const thumbnail = await loadThumbnailer();
+  const sharp = await loadSharp();
 
   const warnings = [];
   const errors = [];
@@ -89,8 +154,8 @@ async function main() {
   for (const category of categories) {
     const sourceDir = path.join(sourceRoot, category.folder);
     const targetDir = path.join(publicRoot, category.id);
-    const thumbDir = path.join(targetDir, 'thumbs');
-    await mkdir(thumbDir, { recursive: true });
+    await mkdir(path.join(targetDir, 'thumbs'), { recursive: true });
+    await mkdir(path.join(targetDir, 'score'), { recursive: true });
 
     let entries;
     try {
@@ -120,21 +185,32 @@ async function main() {
       warnings.push(`${category.id}: 예상 ${category.expectedCount}개, 실제 ${files.length}개`);
     }
 
-    for (const { name, exerciseNo } of files) {
+    const results = await mapLimit(files, CONCURRENCY, async ({ name, exerciseNo }) => {
       const id = `${category.id}_ex${pad2(exerciseNo)}`;
       const fileStem = `ex${pad2(exerciseNo)}`;
       const sourcePath = path.join(sourceDir, name);
       const { width, height } = await readPngSize(sourcePath);
       await copyFile(sourcePath, path.join(targetDir, `${fileStem}.png`));
 
-      let thumbSrc = `/strums/${category.id}/${fileStem}.png`;
-      if (thumbnail) {
-        await thumbnail(sourcePath, path.join(thumbDir, `${fileStem}.webp`));
-        thumbSrc = `/strums/${category.id}/thumbs/${fileStem}.webp`;
-      }
-
       const rhythm = rhythmById.get(id);
       if (!rhythm) warnings.push(`${id}: 리듬 데이터가 없습니다(클릭 전용으로 재생됨)`);
+
+      const base = `/strums/${category.id}`;
+      const imageSrc = `${base}/${fileStem}.png`;
+      let thumb = { src: imageSrc, width, height };
+      let score;
+      if (sharp) {
+        const processed = await processScore(sharp, {
+          sourcePath,
+          targetDir,
+          fileStem,
+          rhythm,
+          beatsPerBar: category.grid.beatsPerBar,
+        });
+        thumb = { src: `${base}/thumbs/${fileStem}.webp`, ...processed.thumb };
+        if (processed.score) score = { src: `${base}/score/${fileStem}.webp`, ...processed.score };
+        for (const issue of processed.issues) warnings.push(`${id}: ${issue}`);
+      }
       const override = overrides[id] ?? {};
 
       const difficulty =
@@ -143,7 +219,7 @@ async function main() {
           ? difficultyFromScore(difficultyScore(rhythm, category.grid.beatsPerBar))
           : 'intermediate');
 
-      patterns.push({
+      return {
         id,
         categoryId: category.id,
         title: `${category.labelEn} Ex-${exerciseNo}`,
@@ -151,10 +227,11 @@ async function main() {
         exerciseNo,
         displayNo: `Ex${pad2(exerciseNo)}`,
         originalFileName: name,
-        imageSrc: `/strums/${category.id}/${fileStem}.png`,
-        thumbSrc,
+        imageSrc,
         width,
         height,
+        thumb,
+        ...(score ? { score } : {}),
         timeSignature: category.timeSignature,
         countingFeel: countingFeelOf(rhythm) ?? category.countingFeel,
         difficulty,
@@ -170,8 +247,9 @@ async function main() {
           ...(override.tags ?? []),
         ],
         ...(override.notes ? { notes: override.notes } : {}),
-      });
-    }
+      };
+    });
+    patterns.push(...results);
   }
 
   for (const id of Object.keys(overrides)) {
@@ -199,9 +277,7 @@ export const strumPatternsGenerated: StrumPatternManifest[] = ${JSON.stringify(p
       (category) => `${category.id}:${patterns.filter((p) => p.categoryId === category.id).length}`,
     )
     .join(', ');
-  console.log(
-    `Prepared ${patterns.length} strum PNG assets${thumbnail ? ' (+ WebP thumbnails)' : ''}.`,
-  );
+  console.log(`Prepared ${patterns.length} strum PNG assets${sharp ? ' (+ WebP)' : ''}.`);
   console.log(summary);
 
   if (warnings.length) {
@@ -210,15 +286,17 @@ export const strumPatternsGenerated: StrumPatternManifest[] = ${JSON.stringify(p
     if (strict) throw new Error('--strict: 경고가 있어 중단합니다.');
   }
 
-  if (thumbnail) {
-    let original = 0;
-    let thumbs = 0;
-    for (const pattern of patterns) {
-      original += (await stat(path.join(projectRoot, 'public', pattern.imageSrc))).size;
-      thumbs += (await stat(path.join(projectRoot, 'public', pattern.thumbSrc))).size;
-    }
+  if (sharp) {
+    const total = async (pick) => {
+      let sum = 0;
+      for (const pattern of patterns) {
+        const src = pick(pattern);
+        if (src) sum += (await stat(path.join(projectRoot, 'public', src))).size;
+      }
+      return `${(sum / 1024).toFixed(0)}KB`;
+    };
     console.log(
-      `썸네일 합계 ${(thumbs / 1024).toFixed(0)}KB (원본 ${(original / 1024).toFixed(0)}KB)`,
+      `원본 ${await total((p) => p.imageSrc)} · 목록용 ${await total((p) => p.thumb.src)} · 연습용 ${await total((p) => p.score?.src)}`,
     );
   }
 }
