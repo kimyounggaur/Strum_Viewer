@@ -1,32 +1,23 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
+import { cx } from '../../lib/cx';
 
 type IconButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
   label: string;
-  active?: boolean;
   children: ReactNode;
 };
 
-export function IconButton({
-  label,
-  active = false,
-  children,
-  className = '',
-  ...props
-}: IconButtonProps) {
+/** 글자 없는 버튼. 손가락으로 누르기 쉽게 48px, 이름은 스크린리더와 마우스 툴팁으로 알린다. */
+export function IconButton({ label, children, className, ...props }: IconButtonProps) {
   return (
     <button
       type="button"
       aria-label={label}
       title={label}
-      className={[
-        'inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border text-sm transition',
-        'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400',
-        'disabled:cursor-not-allowed disabled:opacity-40',
-        active
-          ? 'border-teal-500 bg-teal-50 text-teal-700 shadow-sm'
-          : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300 hover:bg-slate-50',
+      className={cx(
+        'grid h-12 w-12 shrink-0 place-items-center rounded-full transition-colors',
+        'enabled:hover:bg-slate-900/5 disabled:opacity-35',
         className,
-      ].join(' ')}
+      )}
       {...props}
     >
       {children}

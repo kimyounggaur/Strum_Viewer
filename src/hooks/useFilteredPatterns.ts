@@ -6,51 +6,36 @@ import type { SortMode, StrumCategoryId, StrumPattern } from '../data/strumTypes
 
 type FilterArgs = {
   patterns: StrumPattern[];
-  searchTerm: string;
-  categoryId: StrumCategoryId | 'all';
-  sortMode: SortMode;
-  favorites: Set<string>;
-  recentPatterns: string[];
+  searchTerm?: string;
+  categoryId?: StrumCategoryId | 'all';
+  sortMode?: SortMode;
+  /** 주면 이 안에 있는 패턴만 남긴다(즐겨찾기만 보기) */
+  only?: Set<string>;
 };
 
+/** 리듬·검색어·즐겨찾기로 거르고 번호순 또는 쉬운 것부터 늘어놓는다. */
 export function useFilteredPatterns({
   patterns,
-  searchTerm,
-  categoryId,
-  sortMode,
-  favorites,
-  recentPatterns,
+  searchTerm = '',
+  categoryId = 'all',
+  sortMode = 'exercise',
+  only,
 }: FilterArgs): StrumPattern[] {
   return useMemo(() => {
     const tokens = tokenize(searchTerm);
-    const recentRank = new Map(recentPatterns.map((id, index) => [id, index]));
-
-    const filtered = patterns.filter((pattern) => {
-      if (categoryId !== 'all' && pattern.categoryId !== categoryId) {
-        return false;
-      }
-      return matchesQuery(pattern, categoryById[pattern.categoryId], tokens);
-    });
-
-    return [...filtered].sort((a, b) => {
-      if (sortMode === 'favorites') {
-        const favoriteDiff = Number(favorites.has(b.id)) - Number(favorites.has(a.id));
-        return favoriteDiff || a.exerciseNo - b.exerciseNo;
-      }
-
-      if (sortMode === 'recent') {
-        const aRecent = recentRank.get(a.id) ?? Number.POSITIVE_INFINITY;
-        const bRecent = recentRank.get(b.id) ?? Number.POSITIVE_INFINITY;
-        return aRecent - bRecent || a.exerciseNo - b.exerciseNo;
-      }
-
-      if (sortMode === 'difficulty') {
-        return (
-          difficultyRank[a.difficulty] - difficultyRank[b.difficulty] || a.exerciseNo - b.exerciseNo
-        );
-      }
-
-      return a.exerciseNo - b.exerciseNo;
-    });
-  }, [categoryId, favorites, patterns, recentPatterns, searchTerm, sortMode]);
+    return patterns
+      .filter(
+        (pattern) =>
+          (categoryId === 'all' || pattern.categoryId === categoryId) &&
+          (!only || only.has(pattern.id)) &&
+          matchesQuery(pattern, categoryById[pattern.categoryId], tokens),
+      )
+      .sort((a, b) => {
+        const byLevel =
+          sortMode === 'difficulty'
+            ? difficultyRank[a.difficulty] - difficultyRank[b.difficulty]
+            : 0;
+        return byLevel || a.exerciseNo - b.exerciseNo;
+      });
+  }, [categoryId, only, patterns, searchTerm, sortMode]);
 }

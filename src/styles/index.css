@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  color: #172033;
-  background: #fbfbf8;
+  color: #0f172a;
+  background: #f3f5f6;
   font-family:
     'Pretendard Variable',
     Pretendard,
@@ -19,17 +19,22 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
 }
 
 html {
   min-width: 320px;
-  background: #fbfbf8;
+  background: #f3f5f6;
 }
 
 body {
   min-width: 320px;
-  min-height: 100vh;
   margin: 0;
+  /* 버튼을 두 번 빠르게 눌러도 화면이 확대되지 않게 한다(두 손가락 확대는 그대로 된다) */
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 button,
@@ -38,10 +43,25 @@ select {
   font: inherit;
 }
 
-button:focus-visible,
-input:focus-visible,
-select:focus-visible {
-  outline: 3px solid rgba(20, 184, 166, 0.45);
+/* 폰 브라우저 주소창을 뺀 실제 보이는 높이. dvh를 모르는 브라우저는 vh로 */
+.fill-screen {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.min-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* 좌우 여백. 눕힌 아이폰에서는 노치만큼 더 들여 쓴다. 여백 크기는 --edge로 정한다 */
+.edge-x {
+  padding-left: max(var(--edge, 0.75rem), var(--inset-left, env(safe-area-inset-left)));
+  padding-right: max(var(--edge, 0.75rem), var(--inset-right, env(safe-area-inset-right)));
+}
+
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 3px solid #2dd4bf;
   outline-offset: 2px;
 }
 
@@ -49,24 +69,71 @@ select:focus-visible {
   background: rgba(20, 184, 166, 0.22);
 }
 
-.strum-scrollbar {
-  scrollbar-width: thin;
-  scrollbar-color: #cbd5e1 #f8fafc;
+/* ── 아래에서 올라오는 시트 ── */
+.sheet {
+  width: 100%;
+  max-width: 480px;
+  max-height: 88vh;
+  max-height: 88dvh;
+  margin: auto auto 0;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 24px 24px 0 0;
+  background: #fff;
+  color: inherit;
 }
 
-.strum-scrollbar::-webkit-scrollbar {
-  height: 10px;
-  width: 10px;
+.sheet::backdrop {
+  background: rgba(15, 23, 42, 0.5);
 }
 
-.strum-scrollbar::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 999px;
-  border: 2px solid #f8fafc;
+.sheet[open] {
+  animation: sheet-in 0.22s ease-out;
 }
 
-.strum-scrollbar::-webkit-scrollbar-track {
-  background: #f8fafc;
+@keyframes sheet-in {
+  from {
+    transform: translateY(32px);
+    opacity: 0.4;
+  }
+}
+
+@media (min-width: 640px) {
+  .sheet {
+    margin: auto;
+    border-radius: 24px;
+  }
+}
+
+/* ── 악보와 화살표를 나란히 맞춘 화면(가로) ──
+   화면 높이에 맞춰 폭을 정한다: 폭 = min(화면 폭, (높이 − 화살표 줄) × 악보 비율) */
+.score-fit {
+  container-type: size;
+}
+
+.score-fit > * {
+  --lane: 64px;
+  --lane: clamp(44px, 20cqh, 92px);
+  width: 100%;
+  width: min(100cqw, calc((100cqh - var(--lane) - 30px) * var(--score-ratio)));
+}
+
+/* ── 세로로 든 폰의 "크게 보기" ──
+   화면 회전이 잠겨 있어도 폰만 돌리면 가로로 보이도록 90도 돌려 그린다 */
+.turned {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vh;
+  width: 100dvh;
+  height: 100vw;
+  transform: translateX(100vw) rotate(90deg);
+  transform-origin: 0 0;
+  /* 돌아간 화면의 왼쪽은 폰의 위, 오른쪽은 폰의 아래 */
+  --inset-left: env(safe-area-inset-top);
+  --inset-right: env(safe-area-inset-bottom);
 }
 
 /* 움직임 줄이기 설정을 존중한다 */

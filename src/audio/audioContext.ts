@@ -7,8 +7,18 @@
  */
 let sharedContext: AudioContext | null = null;
 
+/**
+ * 아이폰은 무음(진동) 스위치가 켜져 있으면 Web Audio 소리를 내지 않는다.
+ * 음악 앱처럼 "재생" 용도라고 알려 무음 모드에서도 들리게 한다(Safari 16.4+).
+ */
+function requestPlaybackSession(): void {
+  const { audioSession } = navigator as Navigator & { audioSession?: { type: string } };
+  if (audioSession) audioSession.type = 'playback';
+}
+
 export function getAudioContext(): AudioContext {
   if (!sharedContext) {
+    requestPlaybackSession();
     sharedContext = new AudioContext({ latencyHint: 'interactive' });
   }
   return sharedContext;

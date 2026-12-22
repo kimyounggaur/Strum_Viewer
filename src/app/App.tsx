@@ -1,47 +1,40 @@
-import { Search, X } from 'lucide-react';
-import { useCallback, useEffect, useMemo, useRef } from 'react';
-import { getPatternById, strumPatterns } from '../data/patterns';
+import { useCallback, useEffect, useRef } from 'react';
+import { flushSync } from 'react-dom';
+import { unlockAudio } from '../audio/audioContext';
+import { exTitle } from '../data/labels';
+import { getPatternById } from '../data/patterns';
 import { categoryById } from '../data/strumCategories';
-import type { SortMode, StrumCategoryId, StrumPattern } from '../data/strumTypes';
-import { AppHeader } from '../features/gallery/AppHeader';
-import { CategoryChips } from '../features/gallery/CategoryChips';
-import { CategorySelector } from '../features/gallery/CategorySelector';
-import { EmptyState } from '../features/gallery/EmptyState';
-import { FilterBar } from '../features/gallery/FilterBar';
-import { PatternGallery } from '../features/gallery/PatternGallery';
-import { PatternDetail } from '../features/practice/PatternDetail';
+import type { ListId, StrumPattern } from '../data/strumTypes';
+import { HomeScreen } from '../features/home/HomeScreen';
+import { ListScreen } from '../features/library/ListScreen';
+import { focusSearchInput } from '../features/library/searchFocus';
+import { requestAutoPlay } from '../features/practice/autoPlay';
+import { PracticeScreen } from '../features/practice/PracticeScreen';
 import { useFavorites } from '../hooks/useFavorites';
-import { useFilteredPatterns } from '../hooks/useFilteredPatterns';
 import { usePreview } from '../hooks/usePreview';
 import { useRecentPatterns } from '../hooks/useRecentPatterns';
-import { routeKey } from './routes';
+import { routeKey, type Route } from './routes';
 import { getLastNavigationType, useHashRoute } from './useHashRoute';
 import { useScrollRestoration } from './useScrollRestoration';
 
 const APP_NAME = 'Strum Viewer';
-const HOME_SECTION_LIMIT = 8;
 
-/**
- * 화면 상태는 모두 URL(해시)에서 유도한다 → 새로고침·뒤로가기·링크 공유가 동작한다.
- *   #/                 홈       #/c/<id|all>   카테고리      #/p/<patternId>   상세
- *   ?q=검색어&sort=정렬
- */
+/** 화면 상태는 모두 URL(해시)에서 유도한다 → 새로고침·뒤로가기·링크 공유가 동작한다. */
 function App() {
   const { route, query, navigate, setQuery, back } = useHashRoute();
   const { favorites, favoriteSet, isFavorite, toggleFavorite } = useFavorites();
   const { recentPatterns, rememberPattern } = useRecentPatterns();
   const { previewingId, toggle: togglePreview, stop: stopPreview } = usePreview();
 
-  const searchTerm = query.q ?? '';
-  const sortMode: SortMode = query.sort ?? 'exercise';
-  const selectedPattern = route.name === 'pattern' ? getPatternById(route.patternId) : undefined;
-  const listCategoryId: StrumCategoryId | 'all' =
-    route.name === 'category' ? route.categoryId : 'all';
+  // 주소의 패턴 id는 parseHash가 실제로 있는 것만 통과시킨다
+  const patternId = route.name === 'pattern' ? route.patternId : undefined;
+  const pattern = getPatternById(patternId);
+  const wide = Boolean(patternId && query.wide);
 
   const screenKey = routeKey(route);
   useScrollRestoration(screenKey);
 
-  // 상세에서 뒤로 돌아오면 열었던 카드로 포커스를 돌려준다(키보드·스크린리더 사용자).
+  // 연습 화면에서 뒤로 돌아오면 열었던 줄로 포커스를 돌려준다(키보드·스크린리더 사용자).
   const lastOpenedRef = useRef<string | null>(null);
   useEffect(() => {
     if (route.name === 'pattern' || getLastNavigationType() !== 'pop') return;
@@ -52,62 +45,36 @@ function App() {
       ?.focus({ preventScroll: true });
   }, [route.name, screenKey]);
 
-  // 상세에 들어오면(링크로 바로 들어온 경우 포함) 최근 본 패턴에 기록, 미리듣기는 정지
-  const patternId = selectedPattern?.id;
+  // 연습 화면을 열면(링크로 바로 들어온 경우 포함) 최근 연습에 기록
   useEffect(() => {
-    if (!patternId) return;
-    rememberPattern(patternId);
-    stopPreview();
-  }, [patternId, rememberPattern, stopPreview]);
+    if (patternId) rememberPattern(patternId);
+  }, [patternId, rememberPattern]);
 
-  // 문서 제목
+  // 목록을 벗어나면 미리듣기를 멈춘다
+  useEffect(() => stopPreview, [screenKey, stopPreview]);
+
   useEffect(() => {
-    if (selectedPattern) {
-      document.title = `${selectedPattern.titleKo} · ${APP_NAME}`;
-    } else if (route.name === 'category') {
-      const label =
-        route.categoryId === 'all' ? '전체 패턴' : categoryById[route.categoryId].labelKo;
-      document.title = `${label} · ${APP_NAME}`;
-    } else {
-      document.title = `Lesson Designer ${APP_NAME}`;
+    document.title = `${titleOf(route)} · ${APP_NAME}`;
+  }, [route]);
+
+  // 크게 보기 중에 이전/다음으로 옮긴 뒤 뒤로 나오면, 열었던 패턴이 아니라 보고 있던 패턴에 남는다.
+  const lastWideRef = useRef<string | null>(null);
+  useEffect(() => {
+    const lastWide = lastWideRef.current;
+    lastWideRef.current = wide ? (patternId ?? null) : null;
+    if (!wide && lastWide && patternId && patternId !== lastWide) {
+      if (getLastNavigationType() === 'pop') {
+        navigate({ name: 'pattern', patternId: lastWide }, {}, { replace: true });
+      }
     }
-  }, [route, selectedPattern]);
-
-  const filteredPatterns = useFilteredPatterns({
-    patterns: strumPatterns,
-    searchTerm,
-    categoryId: listCategoryId,
-    sortMode,
-    favorites: favoriteSet,
-    recentPatterns,
-  });
-
-  const recentPatternItems = useMemo(
-    () =>
-      recentPatterns
-        .map((id) => getPatternById(id))
-        .filter((pattern): pattern is StrumPattern => Boolean(pattern))
-        .slice(0, HOME_SECTION_LIMIT),
-    [recentPatterns],
-  );
-
-  // 즐겨찾기는 추가한 순서(최근 추가가 앞)
-  const favoritePatternItems = useMemo(
-    () =>
-      favorites
-        .map((id) => getPatternById(id))
-        .filter((pattern): pattern is StrumPattern => Boolean(pattern)),
-    [favorites],
-  );
+  }, [navigate, patternId, wide]);
 
   const openHome = useCallback(() => navigate({ name: 'home' }), [navigate]);
-
-  // 카테고리를 고르면 검색어는 비운다(정렬은 유지)
-  const openCategory = useCallback(
-    (categoryId: StrumCategoryId | 'all') =>
-      navigate({ name: 'category', categoryId }, { sort: query.sort }),
-    [navigate, query.sort],
-  );
+  const openList = useCallback((listId: ListId) => navigate({ name: 'list', listId }), [navigate]);
+  const openSearch = useCallback(() => {
+    flushSync(() => navigate({ name: 'list', listId: 'all' }));
+    focusSearchInput();
+  }, [navigate]);
 
   const openPattern = useCallback(
     (id: string) => {
@@ -116,208 +83,100 @@ function App() {
     },
     [navigate],
   );
-
-  // 상세에서 이전/다음은 기록을 쌓지 않는다(뒤로가기 한 번에 목록으로)
+  const playPattern = useCallback(
+    (id: string) => {
+      // 소리 허용은 누른 동작 안에서 받아야 한다. 재생은 연습 화면이 열린 다음 시작한다.
+      void unlockAudio();
+      requestAutoPlay(id);
+      openPattern(id);
+    },
+    [openPattern],
+  );
+  // 이전/다음은 기록을 쌓지 않는다(뒤로가기 한 번에 목록으로)
   const openNeighbor = useCallback(
     (id: string) => {
       lastOpenedRef.current = id;
-      navigate({ name: 'pattern', patternId: id }, {}, { replace: true });
+      navigate({ name: 'pattern', patternId: id }, { wide }, { replace: true });
     },
-    [navigate],
+    [navigate, wide],
   );
 
-  const handleSearchChange = useCallback(
-    (value: string) => {
-      if (route.name === 'pattern') {
-        // 상세에서 검색을 시작하면 전체 검색 결과로 이동
-        navigate({ name: 'category', categoryId: 'all' }, { q: value });
-      } else {
-        setQuery({ q: value });
-      }
-    },
-    [navigate, route.name, setQuery],
-  );
+  const enterWide = useCallback(() => {
+    if (patternId) navigate({ name: 'pattern', patternId }, { wide: true });
+  }, [navigate, patternId]);
+  const exitWide = useCallback(() => {
+    if (patternId) back({ name: 'pattern', patternId });
+  }, [back, patternId]);
 
   const previewPattern = useCallback(
-    (pattern: StrumPattern) => {
-      void togglePreview(pattern);
-    },
+    (target: StrumPattern) => void togglePreview(target),
     [togglePreview],
   );
 
-  const galleryProps = {
-    favorites: favoriteSet,
-    onToggleFavorite: toggleFavorite,
-    onOpen: openPattern,
-    onPreview: previewPattern,
-    previewingId,
-  };
+  if (pattern) {
+    return (
+      <PracticeScreen
+        pattern={pattern}
+        wide={wide}
+        isFavorite={isFavorite(pattern.id)}
+        onToggleFavorite={toggleFavorite}
+        onBack={() => back({ name: 'list', listId: pattern.categoryId })}
+        onOpenPattern={openNeighbor}
+        onEnterWide={enterWide}
+        onExitWide={exitWide}
+      />
+    );
+  }
 
-  const scopeLabel = listCategoryId === 'all' ? '전체' : categoryById[listCategoryId].labelKo;
+  if (route.name === 'list') {
+    return (
+      <ListScreen
+        key={route.listId}
+        listId={route.listId}
+        query={query}
+        favorites={favorites}
+        favoriteSet={favoriteSet}
+        recentPatterns={recentPatterns}
+        previewingId={previewingId}
+        onBack={() => back({ name: 'home' })}
+        onOpenHome={openHome}
+        onOpenSearch={openSearch}
+        onQueryChange={setQuery}
+        onOpen={openPattern}
+        onPreview={previewPattern}
+        onToggleFavorite={toggleFavorite}
+      />
+    );
+  }
 
   return (
-    <div className="min-h-screen bg-paper text-ink">
-      <AppHeader
-        searchTerm={searchTerm}
-        onSearchTermChange={handleSearchChange}
-        onHome={openHome}
-      />
-
-      <main className="mx-auto w-full max-w-7xl space-y-6 px-4 py-6 sm:px-6 lg:py-8">
-        {selectedPattern ? (
-          <PatternDetail
-            pattern={selectedPattern}
-            isFavorite={isFavorite(selectedPattern.id)}
-            onToggleFavorite={toggleFavorite}
-            onBack={() => back({ name: 'category', categoryId: selectedPattern.categoryId })}
-            onOpenPattern={openNeighbor}
-          />
-        ) : route.name === 'home' && !searchTerm ? (
-          <>
-            <CategorySelector selectedCategoryId="all" onSelect={openCategory} />
-            <HomeSections
-              recentPatterns={recentPatternItems}
-              favoritePatterns={favoritePatternItems.slice(0, HOME_SECTION_LIMIT)}
-              favoriteTotal={favoritePatternItems.length}
-              onShowAllFavorites={() =>
-                navigate({ name: 'category', categoryId: 'all' }, { sort: 'favorites' })
-              }
-              {...galleryProps}
-            />
-            <section className="space-y-4" aria-labelledby="all-heading">
-              <h2 id="all-heading" className="text-xl font-black text-slate-950 sm:text-2xl">
-                전체 패턴
-              </h2>
-              <FilterBar
-                sortMode={sortMode}
-                onSortModeChange={(sort) => setQuery({ sort })}
-                resultCount={filteredPatterns.length}
-              />
-              <PatternGallery patterns={filteredPatterns} headingLevel={3} {...galleryProps} />
-            </section>
-          </>
-        ) : (
-          <>
-            <CategoryChips selectedCategoryId={listCategoryId} onSelect={openCategory} />
-
-            <section className="space-y-4" aria-labelledby="gallery-heading">
-              <div>
-                <h1 id="gallery-heading" className="text-xl font-black text-slate-950 sm:text-2xl">
-                  {searchTerm
-                    ? `${scopeLabel} · ‘${searchTerm}’ 검색 결과`
-                    : listCategoryId === 'all'
-                      ? '전체 패턴'
-                      : categoryById[listCategoryId].labelKo}
-                </h1>
-                {!searchTerm && listCategoryId !== 'all' ? (
-                  <p className="mt-1 text-sm text-slate-500">
-                    {categoryById[listCategoryId].description}
-                  </p>
-                ) : null}
-                {searchTerm && listCategoryId !== 'all' ? (
-                  <button
-                    type="button"
-                    onClick={() => navigate({ name: 'category', categoryId: 'all' }, query)}
-                    className="mt-2 inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-sm font-bold text-slate-700 hover:border-slate-300"
-                  >
-                    <Search className="h-3.5 w-3.5" aria-hidden="true" />
-                    전체 카테고리에서 찾기
-                  </button>
-                ) : null}
-              </div>
-              <FilterBar
-                sortMode={sortMode}
-                onSortModeChange={(sort) => setQuery({ sort })}
-                resultCount={filteredPatterns.length}
-              />
-              {filteredPatterns.length === 0 && searchTerm ? (
-                <div className="space-y-3">
-                  <EmptyState
-                    headingLevel={2}
-                    title={`‘${searchTerm}’에 맞는 패턴이 없습니다`}
-                    description="Ex 번호(ex03), 박자(3/4), 느낌(셋잇단·스윙), 카테고리 이름으로 찾아보세요."
-                  />
-                  <button
-                    type="button"
-                    onClick={() => setQuery({ q: '' })}
-                    className="inline-flex items-center gap-1.5 text-sm font-bold text-teal-700"
-                  >
-                    <X className="h-4 w-4" aria-hidden="true" />
-                    검색어 지우기
-                  </button>
-                </div>
-              ) : (
-                <PatternGallery patterns={filteredPatterns} {...galleryProps} />
-              )}
-            </section>
-          </>
-        )}
-      </main>
-    </div>
+    <HomeScreen
+      recentPatterns={recentPatterns}
+      favoriteCount={favorites.length}
+      onOpenPattern={openPattern}
+      onPlayPattern={playPattern}
+      onOpenList={openList}
+      onOpenSearch={openSearch}
+    />
   );
 }
 
-type HomeSectionsProps = {
-  recentPatterns: StrumPattern[];
-  favoritePatterns: StrumPattern[];
-  favoriteTotal: number;
-  onShowAllFavorites: () => void;
-  favorites: Set<string>;
-  onOpen: (patternId: string) => void;
-  onToggleFavorite: (patternId: string) => void;
-  onPreview: (pattern: StrumPattern) => void;
-  previewingId: string | null;
-};
-
-function HomeSections({
-  recentPatterns,
-  favoritePatterns,
-  favoriteTotal,
-  onShowAllFavorites,
-  ...galleryProps
-}: HomeSectionsProps) {
-  return (
-    <div className="grid gap-4 xl:grid-cols-2">
-      <section className="min-w-0 space-y-3" aria-labelledby="recent-heading">
-        <h2 id="recent-heading" className="text-xl font-black text-slate-950">
-          최근 본 패턴
-        </h2>
-        {recentPatterns.length > 0 ? (
-          <PatternGallery patterns={recentPatterns} headingLevel={3} {...galleryProps} />
-        ) : (
-          <EmptyState
-            title="아직 최근 본 패턴이 없습니다"
-            description="카테고리에서 패턴을 열면 이곳에 빠르게 모입니다."
-          />
-        )}
-      </section>
-
-      <section className="min-w-0 space-y-3" aria-labelledby="favorite-heading">
-        <div className="flex items-baseline justify-between gap-3">
-          <h2 id="favorite-heading" className="text-xl font-black text-slate-950">
-            즐겨찾기
-          </h2>
-          {favoriteTotal > favoritePatterns.length ? (
-            <button
-              type="button"
-              onClick={onShowAllFavorites}
-              className="text-sm font-bold text-teal-700 hover:underline"
-            >
-              전체 보기 ({favoriteTotal})
-            </button>
-          ) : null}
-        </div>
-        {favoritePatterns.length > 0 ? (
-          <PatternGallery patterns={favoritePatterns} headingLevel={3} {...galleryProps} />
-        ) : (
-          <EmptyState
-            title="즐겨찾기를 추가해 보세요"
-            description="자주 연습할 패턴에 하트를 눌러 모아둘 수 있습니다."
-          />
-        )}
-      </section>
-    </div>
-  );
+function titleOf(route: Route): string {
+  if (route.name === 'pattern') {
+    const pattern = getPatternById(route.patternId);
+    return pattern ? exTitle(pattern) : '연습';
+  }
+  if (route.name === 'home') return '스트럼 연습';
+  switch (route.listId) {
+    case 'all':
+      return '전체 패턴';
+    case 'favorites':
+      return '즐겨찾기';
+    case 'recent':
+      return '최근 연습';
+    default:
+      return categoryById[route.listId].labelKo;
+  }
 }
 
 export default App;

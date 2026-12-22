@@ -5,27 +5,22 @@ import { strumPatterns } from '../data/patterns';
 import type { SortMode, StrumCategoryId } from '../data/strumTypes';
 import { useFilteredPatterns } from './useFilteredPatterns';
 
-/**
- * 검색·정렬 동작을 고정한다. Phase 4에서 검색을 토큰 방식(`src/lib/search.ts`)으로
- * 바꿀 때 이 기대값 중 "현재 동작의 결함"으로 표시한 항목은 바뀌어야 한다.
- */
+/** 검색(`src/lib/search.ts`)·거르기·정렬 동작을 고정한다. */
 function run(
   options: Partial<{
     searchTerm: string;
     categoryId: StrumCategoryId | 'all';
     sortMode: SortMode;
-    favorites: string[];
-    recentPatterns: string[];
+    only: string[];
   }> = {},
 ) {
   const { result } = renderHook(() =>
     useFilteredPatterns({
       patterns: strumPatterns,
-      searchTerm: options.searchTerm ?? '',
-      categoryId: options.categoryId ?? 'all',
-      sortMode: options.sortMode ?? 'exercise',
-      favorites: new Set(options.favorites ?? []),
-      recentPatterns: options.recentPatterns ?? [],
+      searchTerm: options.searchTerm,
+      categoryId: options.categoryId,
+      sortMode: options.sortMode,
+      only: options.only ? new Set(options.only) : undefined,
     }),
   );
   return result.current;
@@ -100,26 +95,12 @@ describe('useFilteredPatterns — 정렬', () => {
     expect(numbers).toEqual([...numbers].sort((a, b) => a - b));
   });
 
-  it('favorites: 즐겨찾기가 앞에, 나머지는 Ex 순', () => {
+  it('즐겨찾기만: 고른 것만 Ex 순으로 남는다', () => {
     const result = run({
       categoryId: 'shuffle',
-      sortMode: 'favorites',
-      favorites: ['shuffle_ex05'],
+      only: ['shuffle_ex05', 'shuffle_ex02', 'calypso_ex01'],
     });
-    expect(result[0].id).toBe('shuffle_ex05');
-    expect(result.slice(1).map((pattern) => pattern.exerciseNo)).toEqual([1, 2, 3, 4, 6]);
-  });
-
-  it('recent: 최근 본 순서가 앞에', () => {
-    const result = run({
-      categoryId: 'shuffle',
-      sortMode: 'recent',
-      recentPatterns: ['shuffle_ex04', 'shuffle_ex02'],
-    });
-    expect(result.slice(0, 2).map((pattern) => pattern.id)).toEqual([
-      'shuffle_ex04',
-      'shuffle_ex02',
-    ]);
+    expect(result.map((pattern) => pattern.id)).toEqual(['shuffle_ex02', 'shuffle_ex05']);
   });
 
   it('difficulty: beginner → intermediate → advanced', () => {

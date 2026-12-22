@@ -1,26 +1,33 @@
-import type { SortMode, StrumCategoryId } from '../data/strumTypes';
+import type { ListId, SortMode, StrumCategoryId } from '../data/strumTypes';
 
 /**
  * 해시 라우트.
- *   #/                     홈 (최근·즐겨찾기 + 전체 갤러리)
- *   #/c/all | #/c/<id>     카테고리
- *   #/p/<patternId>        상세
- *   ?q=<검색어>&sort=<정렬>
+ *   #/                          홈
+ *   #/c/<리듬 id>               리듬별 목록     ?sort=difficulty&fav=1
+ *   #/c/all                     전체 목록·찾기  ?q=<검색어>
+ *   #/c/favorites | #/c/recent  즐겨찾기·최근 연습
+ *   #/p/<patternId>             연습            ?view=wide (크게 보기)
  * 해시 방식이라 정적 호스팅(Vercel 등)에 rewrite 설정 없이 새로고침·링크 공유가 된다.
  */
 export type Route =
-  | { name: 'home' }
-  | { name: 'category'; categoryId: StrumCategoryId | 'all' }
-  | { name: 'pattern'; patternId: string };
+  { name: 'home' } | { name: 'list'; listId: ListId } | { name: 'pattern'; patternId: string };
 
-export type Query = { q?: string; sort?: SortMode };
+export type Query = {
+  /** 검색어 */
+  q?: string;
+  sort?: SortMode;
+  /** 즐겨찾기만 */
+  fav?: boolean;
+  /** 크게 보기 */
+  wide?: boolean;
+};
 
 export type RouteValidators = {
   isCategoryId: (id: string) => id is StrumCategoryId;
   isPatternId: (id: string) => boolean;
 };
 
-const sortModes = new Set<SortMode>(['exercise', 'recent', 'favorites', 'difficulty']);
+const collections = new Set<string>(['all', 'favorites', 'recent']);
 
 export function parseHash(
   hash: string,
@@ -34,29 +41,33 @@ export function parseHash(
   const query: Query = {};
   const q = params.get('q');
   if (q) query.q = q;
-  const sort = params.get('sort');
-  if (sort && sortModes.has(sort as SortMode)) query.sort = sort as SortMode;
+  if (params.get('sort') === 'difficulty') query.sort = 'difficulty';
+  if (params.get('fav') === '1') query.fav = true;
+  if (params.get('view') === 'wide') query.wide = true;
 
+  const [kind, id] = segments;
   let route: Route = { name: 'home' };
-  if (segments[0] === 'c' && segments[1]) {
-    const id = segments[1];
-    if (id === 'all' || isCategoryId(id)) {
-      route = { name: 'category', categoryId: id };
-    }
-  } else if (segments[0] === 'p' && segments[1] && isPatternId(segments[1])) {
-    route = { name: 'pattern', patternId: segments[1] };
+  if (kind === 'c' && id && (collections.has(id) || isCategoryId(id))) {
+    route = { name: 'list', listId: id as ListId };
+  } else if (kind === 'p' && id && isPatternId(id)) {
+    route = { name: 'pattern', patternId: id };
+  } else if (!kind && query.q) {
+    // 예전 주소(홈에서 바로 검색)로 공유된 링크
+    route = { name: 'list', listId: 'all' };
   }
   return { route, query };
 }
 
 export function buildHash(route: Route, query: Query = {}): string {
   let path = '/';
-  if (route.name === 'category') path = `/c/${encodeURIComponent(route.categoryId)}`;
+  if (route.name === 'list') path = `/c/${encodeURIComponent(route.listId)}`;
   if (route.name === 'pattern') path = `/p/${encodeURIComponent(route.patternId)}`;
 
   const params = new URLSearchParams();
   if (query.q && query.q.trim()) params.set('q', query.q);
   if (query.sort && query.sort !== 'exercise') params.set('sort', query.sort);
+  if (query.fav) params.set('fav', '1');
+  if (query.wide) params.set('view', 'wide');
   const search = params.toString();
   return `#${path}${search ? `?${search}` : ''}`;
 }

@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { defaultEngineOptions, type EngineOptions, type EngineStatus } from '../audio/AudioEngine';
 import { engine } from '../audio/engineInstance';
 import type { Instrument, StrumPattern } from '../data/strumTypes';
+import { rememberedTempo, rememberTempo } from '../lib/tempoMemory';
 import { useTransportSnapshot } from './useTransportClock';
 
 export const BPM_MIN = 30;
@@ -17,16 +18,19 @@ export type Transport = {
   isRunning: boolean;
   bpm: number;
   options: EngineOptions;
-  /** idle이면 처음부터, paused면 이어서 */
+  /** 첫 박부터 재생 */
   play: () => Promise<void>;
-  pause: () => Promise<void>;
   stop: () => void;
+  /** 재생 ↔ 멈춤. 한두 마디짜리 반복이라 중간에서 잇지 않고 늘 첫 박부터 시작한다 */
   toggle: () => Promise<void>;
   setBpm: (bpm: number) => void;
   setOptions: (patch: Partial<EngineOptions>) => void;
 };
 
 const optionsKey = 'strum-viewer:transport-options';
+
+/** 재생을 누른 손이 줄까지 돌아갈 시간이 필요하므로 준비 박자는 켜 둔 채로 시작한다. */
+const defaultOptions: EngineOptions = { ...defaultEngineOptions, countIn: true };
 const mixes = new Set(['both', 'strum', 'click']);
 const instruments = new Set<Instrument>(['guitar', 'ukulele']);
 
@@ -35,26 +39,26 @@ function loadOptions(): EngineOptions {
   try {
     const raw = window.localStorage.getItem(optionsKey);
     const parsed: unknown = raw ? JSON.parse(raw) : null;
-    if (!parsed || typeof parsed !== 'object') return { ...defaultEngineOptions };
+    if (!parsed || typeof parsed !== 'object') return { ...defaultOptions };
     const value = parsed as Record<string, unknown>;
     return {
-      loop: typeof value.loop === 'boolean' ? value.loop : defaultEngineOptions.loop,
-      countIn: typeof value.countIn === 'boolean' ? value.countIn : defaultEngineOptions.countIn,
+      loop: typeof value.loop === 'boolean' ? value.loop : defaultOptions.loop,
+      countIn: typeof value.countIn === 'boolean' ? value.countIn : defaultOptions.countIn,
       mix:
         typeof value.mix === 'string' && mixes.has(value.mix)
           ? (value.mix as EngineOptions['mix'])
-          : defaultEngineOptions.mix,
+          : defaultOptions.mix,
       instrument:
         typeof value.instrument === 'string' && instruments.has(value.instrument as Instrument)
           ? (value.instrument as Instrument)
-          : defaultEngineOptions.instrument,
+          : defaultOptions.instrument,
       volume:
         typeof value.volume === 'number' && value.volume >= 0 && value.volume <= 1
           ? value.volume
-          : defaultEngineOptions.volume,
+          : defaultOptions.volume,
     };
   } catch {
-    return { ...defaultEngineOptions };
+    return { ...defaultOptions };
   }
 }
 
@@ -66,26 +70,28 @@ function saveOptions(options: EngineOptions) {
   }
 }
 
+/** 지난번에 연습하던 빠르기, 없으면 추천 빠르기 */
+export function startingBpm(pattern: StrumPattern): number {
+  return clampBpm(rememberedTempo(pattern.id) ?? pattern.recommendedBpm.default);
+}
+
 /**
- * 상세 화면의 재생 제어.
- * 패턴이 바뀌면 이전 재생을 정지하고 새 패턴을 엔진에 올리며, BPM은 새 패턴의 추천값으로 돌아간다.
- * 언마운트(목록으로 돌아감) 시에도 정지한다.
+ * 연습 화면의 재생 제어.
+ * 패턴이 바뀌면 이전 재생을 정지하고 새 패턴을 엔진에 올리며, BPM은 그 패턴에서
+ * 지난번에 쓰던 값(없으면 추천값)이 된다. 언마운트(목록으로 돌아감) 시에도 정지한다.
  */
 export function useTransport(pattern: StrumPattern): Transport {
   const snapshot = useTransportSnapshot();
-  // BPM은 "어느 패턴의 값인지"와 함께 저장한다. 패턴이 바뀌면 렌더 중에 추천값으로 유도되므로
+  // BPM은 "어느 패턴의 값인지"와 함께 저장한다. 패턴이 바뀌면 렌더 중에 시작값으로 유도되므로
   // effect에서 setState로 리셋할 필요가 없다.
-  const [bpmState, setBpmState] = useState(() => ({
-    patternId: pattern.id,
-    bpm: clampBpm(pattern.recommendedBpm.default),
-  }));
-  const bpm =
-    bpmState.patternId === pattern.id ? bpmState.bpm : clampBpm(pattern.recommendedBpm.default);
+  const initialBpm = useMemo(() => startingBpm(pattern), [pattern]);
+  const [bpmState, setBpmState] = useState({ patternId: pattern.id, bpm: initialBpm });
+  const bpm = bpmState.patternId === pattern.id ? bpmState.bpm : initialBpm;
   const [options, setOptionsState] = useState<EngineOptions>(loadOptions);
 
   // 패턴 진입: 엔진에 올린다. 패턴 변경·언마운트: 이 패턴의 재생을 정지.
   useEffect(() => {
-    engine.load(pattern, clampBpm(pattern.recommendedBpm.default));
+    engine.load(pattern, startingBpm(pattern));
     engine.setOptions(options);
     return () => {
       if (engine.patternId === pattern.id) {
@@ -108,15 +114,9 @@ export function useTransport(pattern: StrumPattern): Transport {
   }, [bpm, pattern]);
 
   const play = useCallback(async () => {
-    if (engine.patternId === pattern.id && engine.status === 'paused') {
-      await engine.resume();
-      return;
-    }
     ensureLoaded();
     await engine.start(options);
-  }, [ensureLoaded, options, pattern.id]);
-
-  const pause = useCallback(() => engine.pause(), []);
+  }, [ensureLoaded, options]);
 
   const stop = useCallback(() => {
     if (engine.patternId === pattern.id) {
@@ -125,23 +125,21 @@ export function useTransport(pattern: StrumPattern): Transport {
   }, [pattern.id]);
 
   const toggle = useCallback(async () => {
-    if (status === 'playing' || status === 'counting-in') {
-      await engine.pause();
-    } else {
-      await play();
-    }
-  }, [play, status]);
+    if (status === 'idle') await play();
+    else stop();
+  }, [play, status, stop]);
 
   const setBpm = useCallback(
     (next: number) => {
       if (!Number.isFinite(next)) return;
       const clamped = clampBpm(next);
       setBpmState({ patternId: pattern.id, bpm: clamped });
+      rememberTempo(pattern.id, clamped === pattern.recommendedBpm.default ? null : clamped);
       if (engine.patternId === pattern.id) {
         engine.setBpm(clamped);
       }
     },
-    [pattern.id],
+    [pattern],
   );
 
   const setOptions = useCallback((patch: Partial<EngineOptions>) => {
@@ -159,7 +157,6 @@ export function useTransport(pattern: StrumPattern): Transport {
     bpm,
     options,
     play,
-    pause,
     stop,
     toggle,
     setBpm,

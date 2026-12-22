@@ -49,6 +49,8 @@ export type EngineEvent =
 export type EnginePosition = {
   status: EngineStatus;
   cycle: number;
+  /** 첫 박이 울리기 시작했는지. 준비 박자 중이거나 시작 직전이면 false */
+  started: boolean;
   /** 0..1 루프 진행도 */
   progress: number;
   /** rhythm.strokes 원본 인덱스. -1 = 없음 */
@@ -210,6 +212,7 @@ export class AudioEngine {
     const idle: EnginePosition = {
       status: this.statusValue,
       cycle: 0,
+      started: false,
       progress: 0,
       activeStrokeIndex: -1,
       countIn: null,
@@ -247,6 +250,7 @@ export class AudioEngine {
     return {
       status: this.statusValue,
       cycle,
+      started: true,
       progress: Math.min(1, offset / loopDuration),
       activeStrokeIndex: activeStrokeAt(timeline, offset),
       countIn: null,
