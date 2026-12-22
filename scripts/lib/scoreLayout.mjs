@@ -1,10 +1,10 @@
 /**
  * 악보 PNG 읽기.
  *
- * 스트로크 기호(⊓ 다운, V 업)와 악센트(>)를 이미지에서 찾아
+ * 스트로크 기호(⊓ 다운, V 업)와 악센트(>)·스타카토(점)를 이미지에서 찾아
  *  1. 기호마다 가로 위치를 잰다        → 재생선·화살표를 악보와 정확히 맞춘다
  *  2. 연습 화면에 보일 영역을 정한다    → 박자표·도돌이표·옆 예제가 잘려 들어온 줄을 뺀다
- *  3. 리듬 데이터와 비교한다            → 개수·방향·타이밍·악센트가 다르면 알려준다
+ *  3. 리듬 데이터와 비교한다            → 개수·방향·타이밍·악센트·스타카토가 다르면 알려준다
  *
  * 좌표는 모두 원본 이미지 기준 0..1. 이 교재(한 줄 악보 + 위쪽 기호) 형식을 전제로 한다.
  */
@@ -138,7 +138,8 @@ function strokeKind(blob) {
 /** 악보에 인쇄된 기호를 읽는다. 스트로크 기호가 하나도 없으면 null. */
 export function readSymbols(image) {
   const { width, height } = image;
-  const small = findBlobs(image).filter((blob) => {
+  const blobs = findBlobs(image);
+  const small = blobs.filter((blob) => {
     const w = (blob.x1 - blob.x0) / width;
     const h = (blob.y1 - blob.y0) / height;
     return w >= 0.008 && w <= 0.06 && h >= 0.04 && h <= 0.45;
@@ -170,7 +171,24 @@ export function readSymbols(image) {
     .sort(byX)
     .map((blob) => nearestIndex(strokes, blob.x + 0.02));
 
-  return { strokes, stray, accents: [...new Set(accents)] };
+  // 스타카토는 기호 위에 찍힌 작고 네모난 점
+  const staccatos = blobs
+    .filter((blob) => {
+      const w = blob.x1 - blob.x0;
+      const h = blob.y1 - blob.y0;
+      return (
+        w / width > 0.004 &&
+        w / width < 0.014 &&
+        w / h > 0.7 &&
+        w / h < 1.4 &&
+        blob.y1 / height <= rowTop
+      );
+    })
+    .map(describe)
+    .sort(byX)
+    .map((blob) => nearestIndex(strokes, blob.x));
+
+  return { strokes, stray, accents: [...new Set(accents)], staccatos: [...new Set(staccatos)] };
 }
 
 function nearestIndex(strokes, x) {
@@ -192,7 +210,7 @@ function printedStep(step, rhythm) {
  * @returns {{ issues: string[], startX: number, endX: number }} startX = 첫 칸, endX = 루프 끝
  */
 export function matchRhythm(symbols, rhythm, beatsPerBar) {
-  const { strokes, accents } = symbols;
+  const { strokes, accents, staccatos } = symbols;
   const issues = [];
   const arrow = (dir) => (dir === 'down' ? '↓' : dir === 'up' ? '↑' : '·');
   const line = (list) => list.map((stroke) => arrow(stroke.dir)).join('');
@@ -202,9 +220,14 @@ export function matchRhythm(symbols, rhythm, beatsPerBar) {
     return { issues, startX: strokes[0].x, endX: Math.min(0.96, strokes.at(-1).x + 0.05) };
   }
 
-  const dataAccents = rhythm.strokes.flatMap((stroke, index) => (stroke.accent ? [index] : []));
-  if (dataAccents.join() !== accents.join()) {
-    issues.push(`악센트가 다릅니다. 악보 [${accents}] / 데이터 [${dataAccents}]`);
+  for (const [name, key, printed] of [
+    ['악센트', 'accent', accents],
+    ['스타카토', 'staccato', staccatos],
+  ]) {
+    const inData = rhythm.strokes.flatMap((stroke, index) => (stroke[key] ? [index] : []));
+    if (inData.join() !== printed.join()) {
+      issues.push(`${name}가 다릅니다. 악보 [${printed}] / 데이터 [${inData}]`);
+    }
   }
 
   // 마디마다 첫 스트로크를 기준점으로, 칸 폭은 전체에서 하나로 맞춘다(최소제곱).

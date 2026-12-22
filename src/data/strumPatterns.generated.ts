@@ -3133,8 +3133,7 @@ export const strumPatternsGenerated: StrumPatternManifest[] = [
       "4/4",
       "ex04",
       "ex4"
-    ],
-    "notes": "점(·)이 찍힌 음은 짧게 끊어 치세요."
+    ]
   },
   {
     "id": "shuffle_ex05",

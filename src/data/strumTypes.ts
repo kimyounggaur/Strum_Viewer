@@ -54,6 +54,8 @@ export type Stroke = {
   step: number;
   dir: StrokeDir;
   accent?: boolean;
+  /** 짧게 끊어 치기 (악보에서 기호 위의 점) */
+  staccato?: boolean;
   tie?: boolean;
   durationSteps?: number;
 };

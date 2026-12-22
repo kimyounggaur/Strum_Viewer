@@ -4,7 +4,8 @@ import { formatBeatLabels } from '../../lib/rhythm';
 function strokeName(stroke: Stroke): string {
   if (stroke.tie) return '치지 않기';
   const name = { down: '내려치기', up: '올려치기', mute: '뮤트', rest: '쉼' }[stroke.dir];
-  return stroke.accent ? `${name} 세게` : name;
+  if (stroke.accent) return `${name} 세게`;
+  return stroke.staccato ? `${name} 짧게` : name;
 }
 
 /** 스크린리더용: 화살표를 순서대로 읽어 준다. 화면에는 보이지 않는다. */

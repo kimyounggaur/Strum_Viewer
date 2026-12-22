@@ -99,6 +99,7 @@ async function main() {
   const stringifyStroke = (stroke) => {
     const parts = [`step: ${stroke.step}`, `dir: '${stroke.dir}'`];
     if (stroke.accent) parts.push('accent: true');
+    if (stroke.staccato) parts.push('staccato: true');
     if (stroke.tie) parts.push('tie: true');
     if (stroke.durationSteps != null) parts.push(`durationSteps: ${stroke.durationSteps}`);
     return `{ ${parts.join(', ')} }`;

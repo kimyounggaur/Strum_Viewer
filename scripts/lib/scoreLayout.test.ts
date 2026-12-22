@@ -8,7 +8,7 @@ import { extractExerciseNo } from './png.mjs';
 import { cropFor, matchRhythm, readInk, readSymbols } from './scoreLayout.mjs';
 
 /**
- * 악보 = 정답. 원본 PNG에 인쇄된 ⊓·V·> 를 읽어 재생 데이터(rhythms.source.json)와 비교한다.
+ * 악보 = 정답. 원본 PNG에 인쇄된 ⊓·V·>·점을 읽어 재생 데이터(rhythms.source.json)와 비교한다.
  * 화면의 화살표와 소리가 악보와 어긋나면 여기서 실패한다.
  */
 const root = path.resolve(import.meta.dirname, '../..');
@@ -63,6 +63,10 @@ describe('어긋난 데이터를 잡아낸다', () => {
     ['개수', (strokes: Rhythm['strokes']) => strokes.slice(0, -1)],
     ['타이밍', (strokes: Rhythm['strokes']) => strokes.with(1, { ...strokes[1], step: 3 })],
     ['악센트', (strokes: Rhythm['strokes']) => strokes.with(1, { ...strokes[1], accent: true })],
+    [
+      '스타카토',
+      (strokes: Rhythm['strokes']) => strokes.with(1, { ...strokes[1], staccato: true }),
+    ],
   ])('%s', { timeout: 20_000 }, async (_name, change) => {
     const { symbols, beats } = await read('sixteen-beat-variation_ex04');
     const issues = matchRhythm(

@@ -25,6 +25,9 @@ const ukuleleProfile: VoiceProfile = {
   gain: 0.13,
 };
 
+/** 스타카토: 치자마자 손으로 줄을 막은 길이 */
+const STACCATO_DECAY = 0.14;
+
 function profileFor(instrument: Instrument): VoiceProfile {
   return instrument === 'ukulele' ? ukuleleProfile : guitarProfile;
 }
@@ -88,7 +91,7 @@ export function playStrum(
       frequency,
       time + index * spacing,
       gain / frequencies.length,
-      profile.decay,
+      stroke.staccato ? STACCATO_DECAY : profile.decay,
     ),
   );
 }

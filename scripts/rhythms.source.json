@@ -1449,19 +1449,23 @@
     "strokes": [
       {
         "step": 0,
-        "dir": "down"
+        "dir": "down",
+        "staccato": true
       },
       {
         "step": 2,
-        "dir": "down"
+        "dir": "down",
+        "staccato": true
       },
       {
         "step": 4,
-        "dir": "down"
+        "dir": "down",
+        "staccato": true
       },
       {
         "step": 6,
-        "dir": "down"
+        "dir": "down",
+        "staccato": true
       }
     ],
     "imageLeftPad": 0.22,

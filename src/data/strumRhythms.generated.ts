@@ -1293,10 +1293,10 @@ export const strumRhythms: Record<string, StrumRhythm> = {
     source: 'local',
     note: "verified: four staccato quarter downstrokes only",
     strokes: [
-      { step: 0, dir: 'down' },
-      { step: 2, dir: 'down' },
-      { step: 4, dir: 'down' },
-      { step: 6, dir: 'down' },
+      { step: 0, dir: 'down', staccato: true },
+      { step: 2, dir: 'down', staccato: true },
+      { step: 4, dir: 'down', staccato: true },
+      { step: 6, dir: 'down', staccato: true },
     ],
   },
   'shuffle_ex05': {

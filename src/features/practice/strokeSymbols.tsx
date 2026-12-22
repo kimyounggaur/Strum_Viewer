@@ -83,7 +83,7 @@ export function StrokeTile({ stroke, now, className, arrowClassName }: StrokeTil
       <span
         className={cx(
           'absolute inset-0 grid place-items-center',
-          stroke?.accent && 'top-[24%]', // 위에 악센트 자리를 낸다
+          (stroke?.accent || stroke?.staccato) && 'top-[24%]', // 위에 악센트·점 자리를 낸다
         )}
       >
         {stroke && (stroke.dir === 'down' || stroke.dir === 'up') ? (
@@ -107,6 +107,8 @@ export function StrokeTile({ stroke, now, className, arrowClassName }: StrokeTil
         >
           <path d="M2 1.5L12 5 2 8.5" />
         </svg>
+      ) : stroke?.staccato ? (
+        <span className="absolute left-1/2 top-[11%] h-2 w-2 -translate-x-1/2 rounded-[1px] bg-current" />
       ) : null}
     </div>
   );

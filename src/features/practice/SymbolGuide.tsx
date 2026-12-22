@@ -36,6 +36,12 @@ export function SymbolGuide({ rhythm, className }: { rhythm: StrumRhythm; classN
           세게
         </li>
       ) : null}
+      {has((stroke) => Boolean(stroke.staccato)) ? (
+        <li className={item}>
+          <span className="h-1.5 w-1.5 bg-current" aria-hidden="true" />
+          짧게 끊기
+        </li>
+      ) : null}
       {has((stroke) => Boolean(stroke.tie)) ? (
         <li className={item}>
           <span

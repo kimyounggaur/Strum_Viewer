@@ -37,7 +37,7 @@ public/strums/                 # 생성물 (git 제외)
 scripts/prepareStrumAssets.mjs # 악보 → 이미지·기호 위치·매니페스트
 scripts/buildRhythms.mjs       # rhythms.source.json → strumRhythms.generated.ts
 scripts/rhythms.source.json    # 리듬(스트로크) 전사 원본
-scripts/lib/scoreLayout.mjs    # 악보에서 ⊓·V·>를 읽어 위치를 재고 전사와 비교
+scripts/lib/scoreLayout.mjs    # 악보에서 ⊓·V·>·점을 읽어 위치를 재고 전사와 비교
 scripts/lib/scoreImage.mjs     # 목록용·연습용 악보 이미지 만들기
 src/app/                       # 라우팅, 화면 전환
 src/audio/                     # Web Audio 엔진(예약 재생), voices/ 음색
@@ -62,7 +62,7 @@ scripts/rhythms.source.json ─ scripts/buildRhythms.mjs ─→ src/data/strumRh
 
 - `*.generated.ts`는 직접 고치지 않습니다. 원본(JSON·PNG)을 고치고 `npm run prepare:data`를 돌린 뒤 생성물도 함께 커밋합니다(CI가 최신인지 검사).
 - 카테고리 정의(이름·설명·박자·추천 빠르기·원본 폴더)는 `src/data/categories.json` 한 곳에만 있습니다.
-- **스크립트가 악보의 기호를 직접 읽어 전사와 비교합니다.** 스트로크 개수·방향·위치·악센트가 다르면 경고하고, `npm test`에서는 실패합니다. 재생선과 화살표 위치도 이때 잰 값을 씁니다.
+- **스크립트가 악보의 기호를 직접 읽어 전사와 비교합니다.** 스트로크 개수·방향·위치·악센트·스타카토가 다르면 경고하고, `npm test`에서는 실패합니다. 재생선과 화살표 위치도 이때 잰 값을 씁니다.
 - 폭 1000px 미만인 원본(8분의 12박·8분의 6박)은 확대하면서 선을 또렷하게 다듬습니다.
 
 ### 악보 추가
@@ -76,7 +76,7 @@ scripts/rhythms.source.json ─ scripts/buildRhythms.mjs ─→ src/data/strumRh
 
 ### 리듬 전사 (`scripts/rhythms.source.json`)
 
-패턴 id(`<카테고리 id>_exNN`)마다 `subdivision`(한 박 칸 수), `feelTiming`(straight/swing/triplet/compound), `bars`, `strokes[{ step, dir, accent?, tie? }]`를 적습니다.
+패턴 id(`<카테고리 id>_exNN`)마다 `subdivision`(한 박 칸 수), `feelTiming`(straight/swing/triplet/compound), `bars`, `strokes[{ step, dir, accent?, staccato?, tie? }]`를 적습니다.
 
 - 셋잇단·겹박자에 16분음표가 섞이면 `subdivision: 6`으로 적습니다.
 - 악보에 `(V)`처럼 괄호로 묶여 치지 않는 자리는 `tie: true`로 적습니다. 화면에는 점선 칸("치지 않기")으로 나옵니다.
